@@ -6376,17 +6376,33 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "pmod:PMOD-Device-x2-Type-1A-GPIO"
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016)
+				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "PMOD"
-				(at -3.302 -1.27 0)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6395,8 +6411,8 @@
 					)
 				)
 			)
-			(property "Value" "PMOD-Device-x2-Type-1A-GPIO"
-				(at -9.144 -18.034 90)
+			(property "Footprint" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6404,32 +6420,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "pmod-conn_6x2:pmod_pin_array_6x2"
-				(at -11.43 -18.034 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
 				)
 			)
 			(property "Datasheet" ""
-				(at -1.27 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6440,7 +6433,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "pmod_pin_array_6x2"
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6451,87 +6444,60 @@
 					)
 				)
 			)
-			(symbol "PMOD-Device-x2-Type-1A-GPIO_0_0"
-				(text "Top Row"
-					(at -7.366 3.302 900)
-					(effects
-						(font
-							(size 0.9906 0.9906)
-						)
-					)
-				)
-				(text "Bottom Row"
-					(at -7.366 -13.462 900)
-					(effects
-						(font
-							(size 0.9906 0.9906)
-						)
-					)
-				)
-				(text "Type 1A"
-					(at -6.604 18.288 0)
-					(effects
-						(font
-							(size 0.9906 0.9906)
-						)
-						(justify left)
-					)
-				)
-				(text "GPIO"
-					(at -6.604 16.51 0)
-					(effects
-						(font
-							(size 0.9906 0.9906)
-						)
-						(justify left)
-					)
-				)
-				(text "(Furthest from the edge)"
-					(at -5.842 5.08 900)
-					(effects
-						(font
-							(size 0.508 0.508)
-						)
-					)
-				)
-				(text "(Closest to the edge)"
-					(at -5.842 -13.462 900)
-					(effects
-						(font
-							(size 0.508 0.508)
-						)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(symbol "PMOD-Device-x2-Type-1A-GPIO_0_1"
-				(rectangle
-					(start -6.35 -2.54)
-					(end 0 -17.78)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(rectangle
-					(start 0 15.24)
-					(end -6.35 0)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
 			)
-			(symbol "PMOD-Device-x2-Type-1A-GPIO_1_1"
-				(pin bidirectional line
-					(at 3.81 13.97 180)
-					(length 3.81)
-					(name "IOA0"
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6539,204 +6505,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 11.43 180)
-					(length 3.81)
-					(name "IOA1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 8.89 180)
-					(length 3.81)
-					(name "IOA2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 6.35 180)
-					(length 3.81)
-					(name "IOA3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out non_logic
-					(at 3.81 3.81 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out non_logic
-					(at 3.81 1.27 180)
-					(length 3.81)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 -3.81 180)
-					(length 3.81)
-					(name "IOB0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 -6.35 180)
-					(length 3.81)
-					(name "IOB1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 -8.89 180)
-					(length 3.81)
-					(name "IOB2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 -11.43 180)
-					(length 3.81)
-					(name "IOB3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out non_logic
-					(at 3.81 -13.97 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out non_logic
-					(at 3.81 -16.51 180)
-					(length 3.81)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7437,6 +7205,12 @@
 		(uuid "02289c61-13df-495e-a809-03e3a71bb201")
 	)
 	(junction
+		(at 248.92 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07aa670a-9ec7-49cb-b423-10dddc37d783")
+	)
+	(junction
 		(at 255.27 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7521,6 +7295,12 @@
 		(uuid "876a68ce-bc84-420e-b128-3d6e2ddd2a08")
 	)
 	(junction
+		(at 254 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99afadcd-0894-47c4-9a14-3e8da5b3edef")
+	)
+	(junction
 		(at 106.68 350.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7531,6 +7311,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1f6cb05-e863-4a7b-a76e-537bf5699028")
+	)
+	(junction
+		(at 251.46 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c10aad63-9bb5-4948-a2d4-45b67c3638ed")
 	)
 	(junction
 		(at 92.71 375.92)
@@ -7567,6 +7353,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5580a21-6eb6-413a-ba5e-74121cead3c5")
+	)
+	(junction
+		(at 132.08 350.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eab0b69c-f742-476e-b3ec-f454c0ff988f")
 	)
 	(junction
 		(at 34.29 50.8)
@@ -7624,13 +7416,13 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 118.11) (xy 96.52 109.22)
+			(xy 57.15 148.59) (xy 57.15 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "021bc556-a9d0-4fee-9195-79fe03347a9b")
+		(uuid "02a41aa3-7b72-4483-95c8-9577f2bb1bdf")
 	)
 	(wire
 		(pts
@@ -7724,13 +7516,13 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 41.91) (xy 251.46 22.86)
+			(xy 83.82 118.11) (xy 83.82 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0d4af971-5694-4ff7-b270-6832fe229fc3")
+		(uuid "0b1290ad-0c7b-47ee-bc5e-b86a3144e192")
 	)
 	(wire
 		(pts
@@ -7764,16 +7556,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 157.48) (xy 412.75 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11a16d39-8ea9-45b3-8bcb-1c0f3cbfdbd9")
-	)
-	(wire
-		(pts
 			(xy 280.67 189.23) (xy 295.91 189.23)
 		)
 		(stroke
@@ -7784,17 +7566,17 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 162.56) (xy 412.75 162.56)
+			(xy 424.18 92.71) (xy 433.07 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12c1fc53-8346-47e4-bd28-83c036c142b4")
+		(uuid "1388b277-91f2-4303-a5d1-97767a6e4cc3")
 	)
 	(wire
 		(pts
-			(xy 41.91 231.14) (xy 41.91 222.25)
+			(xy 41.91 231.14) (xy 41.91 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7954,7 +7736,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 175.26) (xy 43.18 166.37)
+			(xy 43.18 175.26) (xy 43.18 170.18)
 		)
 		(stroke
 			(width 0)
@@ -7974,7 +7756,17 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 373.38) (xy 147.32 356.87)
+			(xy 424.18 95.25) (xy 433.07 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21f6b70f-5eae-476b-aa35-47e6980cc016")
+	)
+	(wire
+		(pts
+			(xy 147.32 373.38) (xy 147.32 360.68)
 		)
 		(stroke
 			(width 0)
@@ -7991,6 +7783,16 @@
 			(type default)
 		)
 		(uuid "22a22dfe-0e6b-43f0-8511-cdf18788ac5f")
+	)
+	(wire
+		(pts
+			(xy 80.01 275.59) (xy 80.01 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24b2bea0-315d-4cc9-abe3-016240e77d9a")
 	)
 	(wire
 		(pts
@@ -8021,6 +7823,16 @@
 			(type default)
 		)
 		(uuid "264246c8-2038-4f55-aeb4-4d6bcc43a1c4")
+	)
+	(wire
+		(pts
+			(xy 248.92 33.02) (xy 248.92 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264e40c7-b22b-4aed-abc0-8b4e5db1fa05")
 	)
 	(wire
 		(pts
@@ -8064,36 +7876,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 132.08) (xy 412.75 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a7b82d3-f891-4fe8-901b-fb60020b4002")
-	)
-	(wire
-		(pts
-			(xy 421.64 139.7) (xy 412.75 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2aed5f08-3356-47d4-8c8b-a7f12dd83ec2")
-	)
-	(wire
-		(pts
-			(xy 226.06 83.82) (xy 217.17 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cb05d43-df82-498c-aae1-4b1a0a350f82")
-	)
-	(wire
-		(pts
 			(xy 280.67 199.39) (xy 295.91 199.39)
 		)
 		(stroke
@@ -8101,6 +7883,16 @@
 			(type default)
 		)
 		(uuid "2f0415c5-fc83-465c-8928-2f5f23a845a3")
+	)
+	(wire
+		(pts
+			(xy 132.08 350.52) (xy 134.62 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f46b115-c403-4dd1-b4e3-4f97359bfa5c")
 	)
 	(wire
 		(pts
@@ -8131,16 +7923,6 @@
 			(type default)
 		)
 		(uuid "2fefeddc-5a83-426d-94b1-f5bf7e70a28f")
-	)
-	(wire
-		(pts
-			(xy 85.09 148.59) (xy 85.09 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30127360-795d-4e83-b2c5-db47d9cec6d4")
 	)
 	(wire
 		(pts
@@ -8244,7 +8026,17 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 175.26) (xy 57.15 166.37)
+			(xy 43.18 148.59) (xy 43.18 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37c44d02-bce1-44d2-a1e9-71b9ebae03d7")
+	)
+	(wire
+		(pts
+			(xy 57.15 175.26) (xy 57.15 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8281,16 +8073,6 @@
 			(type default)
 		)
 		(uuid "3ad1a6b3-7bd4-462e-b870-f7dd6b896070")
-	)
-	(wire
-		(pts
-			(xy 421.64 160.02) (xy 412.75 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ba5cbc3-3701-40a2-b1d5-9d319802b5b6")
 	)
 	(wire
 		(pts
@@ -8384,6 +8166,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 35.56) (xy 256.54 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45ddc063-45bc-4005-9cdf-6971a1b87740")
+	)
+	(wire
+		(pts
 			(xy 354.33 135.89) (xy 363.22 135.89)
 		)
 		(stroke
@@ -8421,6 +8213,16 @@
 			(type default)
 		)
 		(uuid "49405936-42e2-463d-93b3-d6910681d1bf")
+	)
+	(wire
+		(pts
+			(xy 99.06 148.59) (xy 99.06 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae3b0e7-eacd-4421-9f92-e5e26c69b00f")
 	)
 	(wire
 		(pts
@@ -8494,6 +8296,26 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 35.56) (xy 248.92 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d7b8eb-b171-42d9-b227-a493d7d3bcfa")
+	)
+	(wire
+		(pts
+			(xy 398.78 139.7) (xy 407.67 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52cd2dac-6a6f-4770-b296-95b3b6766398")
+	)
+	(wire
+		(pts
 			(xy 255.27 140.97) (xy 266.7 140.97)
 		)
 		(stroke
@@ -8514,16 +8336,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 41.91) (xy 248.92 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "537949eb-f166-4484-b040-59f07dfaabfd")
-	)
-	(wire
-		(pts
 			(xy 137.16 152.4) (xy 128.27 152.4)
 		)
 		(stroke
@@ -8534,7 +8346,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 214.63) (xy 78.74 223.52)
+			(xy 78.74 217.17) (xy 78.74 223.52)
 		)
 		(stroke
 			(width 0)
@@ -8591,16 +8403,6 @@
 			(type default)
 		)
 		(uuid "5a010660-4a0b-4680-b361-32d4c3b60537")
-	)
-	(wire
-		(pts
-			(xy 421.64 144.78) (xy 412.75 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c098912-af79-457b-82fe-794c2af4c025")
 	)
 	(wire
 		(pts
@@ -8744,16 +8546,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 137.16) (xy 412.75 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "600eba23-df33-465d-acec-11eecf19550f")
-	)
-	(wire
-		(pts
 			(xy 68.58 50.8) (xy 73.66 50.8)
 		)
 		(stroke
@@ -8781,6 +8573,16 @@
 			(type default)
 		)
 		(uuid "62caa8d4-974c-461b-9f20-9334d3f03cc7")
+	)
+	(wire
+		(pts
+			(xy 251.46 35.56) (xy 251.46 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62fbd99c-4b48-4923-9f92-0c81db569162")
 	)
 	(wire
 		(pts
@@ -8851,6 +8653,26 @@
 			(type default)
 		)
 		(uuid "68675271-1786-4ae4-8bed-f61fc0d5bf1b")
+	)
+	(wire
+		(pts
+			(xy 424.18 90.17) (xy 433.07 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69322aed-35b2-43de-a58c-65cb246b3bf0")
+	)
+	(wire
+		(pts
+			(xy 71.12 148.59) (xy 71.12 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ab57dd4-33e2-4eed-82f8-78c72d29b9f9")
 	)
 	(wire
 		(pts
@@ -9004,13 +8826,23 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 278.13) (xy 88.9 278.13)
+			(xy 72.39 278.13) (xy 80.01 278.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "76e4af2a-887f-4bfc-aa93-7aec98997962")
+	)
+	(wire
+		(pts
+			(xy 256.54 35.56) (xy 256.54 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "779e5d93-b82a-4d94-81c2-559b30594ef9")
 	)
 	(wire
 		(pts
@@ -9031,6 +8863,16 @@
 			(type default)
 		)
 		(uuid "78c0987a-f447-41d9-985d-5cd95862f097")
+	)
+	(wire
+		(pts
+			(xy 398.78 137.16) (xy 407.67 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78e8e8c4-d4fc-4ac4-8fe6-0a4b5007d165")
 	)
 	(wire
 		(pts
@@ -9064,6 +8906,16 @@
 	)
 	(wire
 		(pts
+			(xy 398.78 142.24) (xy 407.67 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c5e8eaf-567b-424d-966f-5162a90104e4")
+	)
+	(wire
+		(pts
 			(xy 137.16 104.14) (xy 128.27 104.14)
 		)
 		(stroke
@@ -9071,6 +8923,16 @@
 			(type default)
 		)
 		(uuid "7d8c0374-b20e-42ff-b241-d27c883055e6")
+	)
+	(wire
+		(pts
+			(xy 398.78 132.08) (xy 407.67 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e7823dc-d48e-4d46-ac1b-9c32923533f9")
 	)
 	(wire
 		(pts
@@ -9114,7 +8976,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 83.82) (xy 217.17 54.61)
+			(xy 226.06 83.82) (xy 226.06 76.2)
 		)
 		(stroke
 			(width 0)
@@ -9124,7 +8986,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 175.26) (xy 85.09 166.37)
+			(xy 85.09 175.26) (xy 85.09 170.18)
 		)
 		(stroke
 			(width 0)
@@ -9171,16 +9033,6 @@
 			(type default)
 		)
 		(uuid "877d0878-bf6a-4421-a72e-5744d2ffb35e")
-	)
-	(wire
-		(pts
-			(xy 256.54 41.91) (xy 256.54 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88144a70-4173-41df-a2a6-26a99e1aa0d5")
 	)
 	(wire
 		(pts
@@ -9304,16 +9156,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 148.59) (xy 29.21 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "932dac6b-9de6-4bf3-a826-2c50df4efe93")
-	)
-	(wire
-		(pts
 			(xy 137.16 160.02) (xy 128.27 160.02)
 		)
 		(stroke
@@ -9321,6 +9163,16 @@
 			(type default)
 		)
 		(uuid "95bd18ef-3bf3-4a7c-b071-26cba52c3230")
+	)
+	(wire
+		(pts
+			(xy 251.46 35.56) (xy 254 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c7e3fb-4f27-48c1-bd8f-4bf767cd39c7")
 	)
 	(wire
 		(pts
@@ -9414,16 +9266,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 149.86) (xy 412.75 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b2fc4b6-049b-4e98-8661-0f8678ce6e39")
-	)
-	(wire
-		(pts
 			(xy 237.49 83.82) (xy 273.05 83.82)
 		)
 		(stroke
@@ -9434,7 +9276,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 175.26) (xy 99.06 166.37)
+			(xy 99.06 175.26) (xy 99.06 170.18)
 		)
 		(stroke
 			(width 0)
@@ -9451,6 +9293,16 @@
 			(type default)
 		)
 		(uuid "a23ff418-b191-422e-9841-7e82d4775609")
+	)
+	(wire
+		(pts
+			(xy 248.92 35.56) (xy 251.46 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a30cb5c8-e3e1-4547-bea3-507c6471c581")
 	)
 	(wire
 		(pts
@@ -9494,13 +9346,23 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 175.26) (xy 29.21 166.37)
+			(xy 29.21 175.26) (xy 29.21 170.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a5011dfe-80bf-4b77-a76f-5168b38700d9")
+	)
+	(wire
+		(pts
+			(xy 398.78 134.62) (xy 407.67 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f5187e-91b7-46fa-9b47-fcf843452ab1")
 	)
 	(wire
 		(pts
@@ -9541,6 +9403,16 @@
 			(type default)
 		)
 		(uuid "abd56e34-1a1d-4efe-9e9e-337d5f252e2e")
+	)
+	(wire
+		(pts
+			(xy 96.52 118.11) (xy 96.52 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abff8761-72ba-42be-a5ad-79db0a56c8b1")
 	)
 	(wire
 		(pts
@@ -9654,23 +9526,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 148.59) (xy 71.12 139.7)
+			(xy 398.78 127) (xy 407.67 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b11b561d-84e4-41f5-ac30-b4c6dcb0c462")
-	)
-	(wire
-		(pts
-			(xy 421.64 134.62) (xy 412.75 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b270ff80-6f3a-473c-9006-0776812c1833")
+		(uuid "b322a0b0-8235-4c1a-9609-fdbf4d8f949e")
 	)
 	(wire
 		(pts
@@ -9684,7 +9546,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 350.52) (xy 134.62 350.52)
+			(xy 424.18 82.55) (xy 433.07 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b35be078-b28b-4159-9240-c7228f8d3fdd")
+	)
+	(wire
+		(pts
+			(xy 121.92 350.52) (xy 132.08 350.52)
 		)
 		(stroke
 			(width 0)
@@ -9744,13 +9616,13 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 148.59) (xy 99.06 139.7)
+			(xy 29.21 148.59) (xy 29.21 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b71c85d9-5f81-4690-9363-c6636af927f8")
+		(uuid "b8b47a68-2d57-4d54-8c85-1e17831706c4")
 	)
 	(wire
 		(pts
@@ -9834,13 +9706,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 148.59) (xy 57.15 139.7)
+			(xy 254 35.56) (xy 254 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c03ca551-0cd6-42a6-8ba0-6ecc15dc47bc")
+		(uuid "be95770d-e798-4be5-8ee9-536366d1bf07")
 	)
 	(wire
 		(pts
@@ -9884,7 +9756,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 231.14) (xy 30.48 222.25)
+			(xy 30.48 231.14) (xy 30.48 226.06)
 		)
 		(stroke
 			(width 0)
@@ -9904,13 +9776,13 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 142.24) (xy 412.75 142.24)
+			(xy 85.09 148.59) (xy 85.09 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c4c10aa7-0129-4910-9aeb-3ed9349dddc1")
+		(uuid "c5d5c1fa-4b94-41d9-9dfa-f91e7a6a985f")
 	)
 	(wire
 		(pts
@@ -9984,7 +9856,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 175.26) (xy 71.12 166.37)
+			(xy 71.12 175.26) (xy 71.12 170.18)
 		)
 		(stroke
 			(width 0)
@@ -10001,16 +9873,6 @@
 			(type default)
 		)
 		(uuid "d1aa6a3b-771f-4373-93cf-4f60883aaeb8")
-	)
-	(wire
-		(pts
-			(xy 83.82 118.11) (xy 83.82 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2066e53-3646-43ba-9699-f4b341ce6edd")
 	)
 	(wire
 		(pts
@@ -10031,6 +9893,16 @@
 			(type default)
 		)
 		(uuid "d6da8ecd-34fd-4cdf-bd83-c71f6637920f")
+	)
+	(wire
+		(pts
+			(xy 398.78 129.54) (xy 407.67 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d82582cc-c8b4-4e76-9bd2-7bf12e2bfce3")
 	)
 	(wire
 		(pts
@@ -10134,13 +10006,13 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 154.94) (xy 412.75 154.94)
+			(xy 424.18 87.63) (xy 433.07 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de330f53-e781-40a0-a626-2a1547480a35")
+		(uuid "de1d19ec-903d-4e4e-a600-ac65ec02dd4d")
 	)
 	(wire
 		(pts
@@ -10194,6 +10066,16 @@
 	)
 	(wire
 		(pts
+			(xy 424.18 85.09) (xy 433.07 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e513eb05-d700-4f66-8ee8-d33ffe4ffb60")
+	)
+	(wire
+		(pts
 			(xy 59.69 223.52) (xy 78.74 223.52)
 		)
 		(stroke
@@ -10221,16 +10103,6 @@
 			(type default)
 		)
 		(uuid "e827fda4-bca8-4fac-bd08-bdbc608a6821")
-	)
-	(wire
-		(pts
-			(xy 254 41.91) (xy 254 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb8df594-280f-4b08-852e-d4f28f7c90b5")
 	)
 	(wire
 		(pts
@@ -10274,6 +10146,16 @@
 	)
 	(wire
 		(pts
+			(xy 398.78 124.46) (xy 407.67 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e19853-4012-44c8-a683-0a9f8ec59841")
+	)
+	(wire
+		(pts
 			(xy 137.16 106.68) (xy 128.27 106.68)
 		)
 		(stroke
@@ -10291,26 +10173,6 @@
 			(type default)
 		)
 		(uuid "f28ae664-e781-4696-bf14-6a7f32e16a62")
-	)
-	(wire
-		(pts
-			(xy 421.64 152.4) (xy 412.75 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2b15cfc-3c53-438f-baef-2084d592091d")
-	)
-	(wire
-		(pts
-			(xy 43.18 148.59) (xy 43.18 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2c75858-4985-4b30-9559-7634a4309894")
 	)
 	(wire
 		(pts
@@ -10502,17 +10364,7 @@
 		)
 		(uuid "02175d1e-9349-496c-8ed5-5a99faa68bf5")
 	)
-	(label "PWR3V3"
-		(at 363.22 44.45 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "038a3af4-a541-42c3-9fea-c0fee492056c")
-	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 72.39 59.69 270)
 		(effects
 			(font
@@ -10552,15 +10404,15 @@
 		)
 		(uuid "04cbfbee-02ad-4d80-b882-c7458d3c7b9c")
 	)
-	(label "PWR3V3"
-		(at 43.18 139.7 270)
+	(label "+3V3"
+		(at 398.78 124.46 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "0590fb1c-2f79-443e-92aa-99da455a2dc8")
+		(uuid "056633d6-d741-4a07-89ac-eec7350081cf")
 	)
 	(label "GND"
 		(at 184.15 127 180)
@@ -10571,16 +10423,6 @@
 			(justify right bottom)
 		)
 		(uuid "089818dc-4720-4420-89f6-fffede20a716")
-	)
-	(label "PWR3V3"
-		(at 99.06 166.37 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "09262299-3591-477a-84fc-d8cca3b02e62")
 	)
 	(label "SDRAM_A5"
 		(at 128.27 157.48 0)
@@ -10622,6 +10464,16 @@
 		)
 		(uuid "0c1364b9-27f8-481c-b66d-ef71a90a67f6")
 	)
+	(label "GPIO0"
+		(at 398.78 139.7 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d0080fe-22bf-4e68-a62f-ca9fbf5ec3a4")
+	)
 	(label "SDRAM_DQM0"
 		(at 234.95 234.95 0)
 		(effects
@@ -10632,7 +10484,7 @@
 		)
 		(uuid "0d78e81f-1872-4ce4-93bc-9b628190f682")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 128.27 124.46 0)
 		(effects
 			(font
@@ -10682,26 +10534,6 @@
 		)
 		(uuid "1498fae8-3fff-4889-8a3e-572c23e8ce93")
 	)
-	(label "PWR3V3"
-		(at 30.48 222.25 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "17bd2d23-2971-4f57-9315-f8eeb981d67f")
-	)
-	(label "PWR3V3"
-		(at 355.6 44.45 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "183d7038-1a0e-4701-9eed-37c57b7a0e32")
-	)
 	(label "FLASH_CSN"
 		(at 441.96 64.77 180)
 		(effects
@@ -10711,16 +10543,6 @@
 			(justify right bottom)
 		)
 		(uuid "19b431dd-ba87-4457-a670-3a88a358017a")
-	)
-	(label "PWR3V3"
-		(at 99.06 139.7 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1af5cf22-3593-46c4-901f-e5180241d69d")
 	)
 	(label "SDRAM_D9"
 		(at 184.15 154.94 180)
@@ -10741,16 +10563,6 @@
 			(justify right bottom)
 		)
 		(uuid "1d688045-6114-4f6d-b0a6-2ac44c14f823")
-	)
-	(label "PWR3V3"
-		(at 71.12 166.37 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1e0f26bb-2a4f-4fac-9632-ade5dcc1865c")
 	)
 	(label "SDRAM_CS_N"
 		(at 234.95 222.25 0)
@@ -10781,16 +10593,6 @@
 			(justify right bottom)
 		)
 		(uuid "238c485f-9e68-4ad4-9187-d75769aedbf8")
-	)
-	(label "PWR3V3"
-		(at 444.5 118.11 270)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "26d8f1c2-c2e8-40c8-9022-98f3ae7470a7")
 	)
 	(label "FLASH_SCLK"
 		(at 344.17 66.04 0)
@@ -10842,26 +10644,6 @@
 		)
 		(uuid "2c70e931-576a-40b3-8ba4-682d7fb8d7fb")
 	)
-	(label "PWR3V3"
-		(at 370.84 44.45 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2d206f97-e090-454d-9f87-76a8bb596f8e")
-	)
-	(label "PWR3V3"
-		(at 254 22.86 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2d6eddea-740e-45b5-b5e9-3d7c1ca7b612")
-	)
 	(label "FLASH_CSN"
 		(at 344.17 63.5 0)
 		(effects
@@ -10881,26 +10663,6 @@
 			(justify left bottom)
 		)
 		(uuid "31ab4838-b901-4f96-a97f-0b3fbc1b68db")
-	)
-	(label "PWR3V3"
-		(at 256.54 22.86 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "31ff2314-686b-4061-ad82-c0ed25f67607")
-	)
-	(label "PWR3V3"
-		(at 71.12 139.7 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "365588a8-37fe-4a17-b062-60eb75751569")
 	)
 	(label "SDRAM_D12"
 		(at 295.91 219.71 180)
@@ -10972,15 +10734,15 @@
 		)
 		(uuid "3de82ebf-a695-4325-a44e-54520274e77f")
 	)
-	(label "SPI1_SCLK"
-		(at 421.64 139.7 180)
+	(label "FLASH_MISO"
+		(at 424.18 90.17 0)
 		(effects
 			(font
 				(size 0.762 0.762)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "3ee774ee-b4dc-4b1e-9b6a-8f9935608219")
+		(uuid "3e80b697-e30f-45d2-9f0a-48c5f33e4bbd")
 	)
 	(label "SDRAM_D13"
 		(at 184.15 139.7 180)
@@ -10991,6 +10753,16 @@
 			(justify right bottom)
 		)
 		(uuid "41903c9b-8e1a-4007-9f13-768a069e0f8f")
+	)
+	(label "GND"
+		(at 424.18 85.09 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "42623e94-a92a-4498-85c0-1f77f441d96c")
 	)
 	(label "USB_CONN_DN"
 		(at 67.31 290.83 180)
@@ -11032,17 +10804,17 @@
 		)
 		(uuid "434138f0-4af1-4abe-85b6-7ff15967234b")
 	)
-	(label "PWR3V3"
-		(at 217.17 54.61 270)
+	(label "FLASH_CSN"
+		(at 424.18 95.25 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "44a8a96b-3053-4222-9241-aa484f5ebe13")
+		(uuid "441284fd-a4bf-4d6b-8bed-5b6d2519c1ea")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 184.15 124.46 180)
 		(effects
 			(font
@@ -11102,15 +10874,25 @@
 		)
 		(uuid "4b822351-c950-400a-82eb-42a70b1f82af")
 	)
-	(label "PWR3V3"
-		(at 143.51 49.53 0)
+	(label "RST_N"
+		(at 398.78 142.24 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
 			(justify left bottom)
 		)
-		(uuid "4d702f47-d280-45d3-aeca-fb0c99ba7715")
+		(uuid "4da5c70e-6c71-4b44-9ba3-555890c410bb")
+	)
+	(label "SPI1_CSN"
+		(at 398.78 129.54 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f947f6a-e113-4af2-9915-82e8418bfae7")
 	)
 	(label "SPI0_CSN"
 		(at 184.15 104.14 180)
@@ -11152,16 +10934,6 @@
 		)
 		(uuid "56b90328-0595-494c-946e-057524ab0772")
 	)
-	(label "PWR3V3"
-		(at 147.32 356.87 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "57523584-d5fe-4dd4-8958-e3ec3e7f6721")
-	)
 	(label "SDRAM_D13"
 		(at 295.91 222.25 180)
 		(effects
@@ -11171,16 +10943,6 @@
 			(justify right bottom)
 		)
 		(uuid "584002a4-8fa3-4c79-9636-19cc8a2c8ec4")
-	)
-	(label "PWR3V3"
-		(at 41.91 222.25 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "593ffdff-0f40-4ab9-aa11-e982356ae5c7")
 	)
 	(label "RST_N"
 		(at 354.33 140.97 0)
@@ -11212,6 +10974,16 @@
 		)
 		(uuid "5b41781b-ec8f-44d7-ab5a-f5e00537ac01")
 	)
+	(label "FLASH_MOSI"
+		(at 424.18 92.71 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b8e6494-2f16-4a36-9ace-795626399c3d")
+	)
 	(label "SDRAM_WE_N"
 		(at 234.95 224.79 0)
 		(effects
@@ -11222,6 +10994,16 @@
 		)
 		(uuid "5be8dd6d-80ad-41e0-b516-162a75c08514")
 	)
+	(label "SPI1_MOSI"
+		(at 398.78 132.08 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c128735-8cfb-42db-afc4-873ccec0d5a1")
+	)
 	(label "SDRAM_A2"
 		(at 128.27 149.86 0)
 		(effects
@@ -11231,16 +11013,6 @@
 			(justify left bottom)
 		)
 		(uuid "5d7062bf-ddbb-4723-b489-ebbffe929c95")
-	)
-	(label "PWR3V3"
-		(at 421.64 162.56 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "5eec8c77-0acd-4f29-adb6-3360cec7bf63")
 	)
 	(label "SDRAM_DQM0"
 		(at 128.27 134.62 0)
@@ -11262,7 +11034,17 @@
 		)
 		(uuid "632f0592-850d-4cdd-a71a-0e3b3532197c")
 	)
-	(label "PWR3V3"
+	(label "FLASH_SCLK"
+		(at 424.18 87.63 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "64eac55b-4e8a-4e8d-8ce8-f29dba3523a2")
+	)
+	(label "+3V3"
 		(at 184.15 162.56 180)
 		(effects
 			(font
@@ -11271,6 +11053,16 @@
 			(justify right bottom)
 		)
 		(uuid "658a8a67-ada7-41e3-af1f-807dc119d592")
+	)
+	(label "SPI1_SCLK"
+		(at 398.78 137.16 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "66027c80-c24a-4e0f-8d4f-a51770a1aac7")
 	)
 	(label "SDRAM_A4"
 		(at 128.27 154.94 0)
@@ -11302,16 +11094,6 @@
 		)
 		(uuid "6b238b95-2725-43da-98ea-f418a1970e9c")
 	)
-	(label "PWR3V3"
-		(at 439.42 118.11 270)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "6bf386f4-ca9d-4029-9cb1-ff1a691688ca")
-	)
 	(label "SDRAM_A6"
 		(at 128.27 160.02 0)
 		(effects
@@ -11331,16 +11113,6 @@
 			(justify left bottom)
 		)
 		(uuid "74f7d9c8-7a23-4d9e-be7f-a8f63cb63602")
-	)
-	(label "PWR3V3"
-		(at 96.52 109.22 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "76c931b7-9461-4007-9fd3-b3fb77e4050b")
 	)
 	(label "USB_DN"
 		(at 110.49 300.99 0)
@@ -11381,26 +11153,6 @@
 			(justify left bottom)
 		)
 		(uuid "78c5d477-1d9d-4f99-8964-5720ca8814be")
-	)
-	(label "PWR5V0"
-		(at 30.48 350.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7bec967d-c995-42d1-b29d-a56923934184")
-	)
-	(label "PWR5V0"
-		(at 88.9 278.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7d2d1fb5-bcd9-46c5-9c4d-f3f9420ee5a8")
 	)
 	(label "SPI1_CSN"
 		(at 354.33 128.27 0)
@@ -11461,16 +11213,6 @@
 			(justify left bottom)
 		)
 		(uuid "837a4059-fbfc-4e58-adf5-9a4a027f5cc9")
-	)
-	(label "SPI1_MISO"
-		(at 421.64 137.16 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "84d21e65-6e85-46bf-8d3b-11b46cf7c999")
 	)
 	(label "UART_RX"
 		(at 184.15 116.84 180)
@@ -11542,7 +11284,7 @@
 		)
 		(uuid "8bbc0bb0-0044-4ffc-9fde-99f56c70d1c4")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 184.15 129.54 180)
 		(effects
 			(font
@@ -11552,7 +11294,7 @@
 		)
 		(uuid "8c7a3e25-4905-427c-82db-e7b6310098cf")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 441.96 77.47 180)
 		(effects
 			(font
@@ -11561,16 +11303,6 @@
 			(justify right bottom)
 		)
 		(uuid "8d8ad80b-428b-4320-9e0e-c0c10b384a21")
-	)
-	(label "PWR3V3"
-		(at 57.15 139.7 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8e5c5161-a58c-4085-b822-fb4e8a2d3b96")
 	)
 	(label "SDRAM_A6"
 		(at 234.95 196.85 0)
@@ -11622,16 +11354,6 @@
 		)
 		(uuid "923f58a9-1561-456b-a9ea-7f2a93e677b9")
 	)
-	(label "PWR3V3"
-		(at 85.09 139.7 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "92471290-59c6-40aa-8872-bc947e10f0e1")
-	)
 	(label "SDRAM_D7"
 		(at 184.15 160.02 180)
 		(effects
@@ -11652,7 +11374,7 @@
 		)
 		(uuid "926a5712-84f3-4abb-a8e8-8f80ea846baa")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 128.27 170.18 0)
 		(effects
 			(font
@@ -11672,7 +11394,7 @@
 		)
 		(uuid "92f19e4d-c02b-457e-ac0f-375266792078")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 128.27 144.78 0)
 		(effects
 			(font
@@ -11681,26 +11403,6 @@
 			(justify left bottom)
 		)
 		(uuid "94bf8b5e-97fb-4719-8e37-28075bf5b2d2")
-	)
-	(label "PWR3V3"
-		(at 85.09 166.37 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "95419145-7705-45f4-bf74-6c1416d38f06")
-	)
-	(label "PWR3V3"
-		(at 397.51 40.64 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9553172d-3fd5-4bc6-b2c4-b8c52c6d1de9")
 	)
 	(label "SDRAM_RAS_N"
 		(at 234.95 217.17 0)
@@ -11712,16 +11414,6 @@
 		)
 		(uuid "9771318b-fbf6-4e76-a4de-5d070a410025")
 	)
-	(label "PWR3V3"
-		(at 408.94 40.64 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "981d6537-c938-4ad1-8e99-ab8377d7bfc8")
-	)
 	(label "SDRAM_A5"
 		(at 234.95 194.31 0)
 		(effects
@@ -11732,6 +11424,16 @@
 		)
 		(uuid "985b1afc-ce71-4155-a935-7cef91f3664c")
 	)
+	(label "+3V3"
+		(at 424.18 82.55 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "989f637d-32f2-4650-b092-a8046f959a51")
+	)
 	(label "SDRAM_A7"
 		(at 128.27 162.56 0)
 		(effects
@@ -11741,26 +11443,6 @@
 			(justify left bottom)
 		)
 		(uuid "9abf8c8c-a951-46ed-84f1-943daee1a15c")
-	)
-	(label "PWR3V3"
-		(at 83.82 109.22 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9c1f92c1-d2a2-48c3-ac06-3959a719a46a")
-	)
-	(label "PWR3V3"
-		(at 29.21 166.37 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9c35ae3f-ae25-4039-9492-53195df2ba0c")
 	)
 	(label "USB_CONN_CC2"
 		(at 144.78 274.32 270)
@@ -11872,7 +11554,7 @@
 		)
 		(uuid "a5b10990-43d0-471b-89fe-6d60b71d9074")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 184.15 149.86 180)
 		(effects
 			(font
@@ -11891,16 +11573,6 @@
 			(justify left bottom)
 		)
 		(uuid "aa68c131-2438-43fa-b41d-ed05c9c19366")
-	)
-	(label "SPI1_MOSI"
-		(at 421.64 134.62 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "ab6dcc12-dfcf-47d1-89bb-658f8a0f6f3c")
 	)
 	(label "SDRAM_A8"
 		(at 234.95 201.93 0)
@@ -11932,15 +11604,15 @@
 		)
 		(uuid "ad12adc1-741f-4f44-b3c2-8b261f633b40")
 	)
-	(label "GND"
-		(at 421.64 142.24 180)
+	(label "SPI1_MISO"
+		(at 398.78 134.62 0)
 		(effects
 			(font
 				(size 0.762 0.762)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "ae032f32-ec9b-434e-bbd8-89064e4503ab")
+		(uuid "afd48578-5cb8-4fad-a52d-4db5cc23cad2")
 	)
 	(label "CLK"
 		(at 162.56 36.83 180)
@@ -11961,16 +11633,6 @@
 			(justify left bottom)
 		)
 		(uuid "b329d3d9-4a15-41d7-9949-df5312e563a7")
-	)
-	(label "PWR3V3"
-		(at 123.19 57.15 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b5409e5a-74c9-464e-951b-1c4defb9e30d")
 	)
 	(label "FLASH_SCLK"
 		(at 128.27 111.76 0)
@@ -12012,16 +11674,6 @@
 		)
 		(uuid "b7dfd91c-6180-48d0-832a-f6a5a032a686")
 	)
-	(label "PWR3V3"
-		(at 383.54 50.8 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b85826b6-2dac-451b-a806-29e3f11cdb0f")
-	)
 	(label "SDRAM_D5"
 		(at 184.15 170.18 180)
 		(effects
@@ -12032,15 +11684,15 @@
 		)
 		(uuid "b8883d87-ad74-409c-aeaa-21812b43160c")
 	)
-	(label "PWR3V3"
-		(at 248.92 22.86 270)
+	(label "GND"
+		(at 398.78 127 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "bb40f7bc-1481-4beb-92b5-ae1b5943c67c")
+		(uuid "bb875645-c346-49f4-b76a-05bcb141ae10")
 	)
 	(label "SDRAM_D15"
 		(at 184.15 134.62 180)
@@ -12071,36 +11723,6 @@
 			(justify right bottom)
 		)
 		(uuid "c0582091-27d0-4395-bbf9-153155159552")
-	)
-	(label "PWR3V3"
-		(at 57.15 166.37 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c2e83dd2-6910-4fe7-99fc-c0ca729ececf")
-	)
-	(label "PWR3V3"
-		(at 280.67 170.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c38b0c3d-6887-41f9-b72b-d20fce42c2f3")
-	)
-	(label "PWR3V3"
-		(at 29.21 139.7 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c40b48cb-f290-4762-9dd1-b09ee3b4c8d9")
 	)
 	(label "SDRAM_CAS_N"
 		(at 184.15 185.42 180)
@@ -12192,16 +11814,6 @@
 		)
 		(uuid "ce55d4e5-cb2b-4927-9979-4a7fc840f632")
 	)
-	(label "PWR3V3"
-		(at 43.18 166.37 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d840d414-474d-4219-817c-1b976ae6f075")
-	)
 	(label "SPI0_MISO"
 		(at 254 91.44 0)
 		(effects
@@ -12242,26 +11854,6 @@
 		)
 		(uuid "dd83979b-a2b8-4775-afba-b3d34c2e0be1")
 	)
-	(label "PWR3V3"
-		(at 212.09 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd931115-8ab3-446f-9f59-31bb5070a530")
-	)
-	(label "PWR3V3"
-		(at 78.74 214.63 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "de307b90-7c2f-4133-a8d1-aad70c153030")
-	)
 	(label "SPI1_MISO"
 		(at 184.15 109.22 180)
 		(effects
@@ -12272,7 +11864,7 @@
 		)
 		(uuid "df9c3413-b9e7-4fa8-9968-329b7d38de2e")
 	)
-	(label "PWR3V3"
+	(label "+3V3"
 		(at 128.27 165.1 0)
 		(effects
 			(font
@@ -12281,16 +11873,6 @@
 			(justify left bottom)
 		)
 		(uuid "dfb33c8c-9122-45a8-b570-823a71e45f36")
-	)
-	(label "SPI1_CSN"
-		(at 421.64 132.08 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "e269cb96-2cd3-4ba5-a5a7-dea8702870ef")
 	)
 	(label "SDRAM_D6"
 		(at 184.15 167.64 180)
@@ -12301,26 +11883,6 @@
 			(justify right bottom)
 		)
 		(uuid "e2a0f49c-cd67-45f5-acc8-36d25f86ffd0")
-	)
-	(label "GPIO0"
-		(at 421.64 149.86 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "e404c4f8-91e8-407c-8ca6-8b6dcb633e5b")
-	)
-	(label "GND"
-		(at 421.64 160.02 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "e5fdc723-f7bb-4777-8e67-e3bcfba9c534")
 	)
 	(label "SPI1_MISO"
 		(at 354.33 133.35 0)
@@ -12341,26 +11903,6 @@
 			(justify left bottom)
 		)
 		(uuid "e888c03d-15cf-4e83-af49-38b970ec5b69")
-	)
-	(label "PWR3V3"
-		(at 421.64 144.78 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "e9c3aaf8-a919-44e2-ac6c-56708b81ce2e")
-	)
-	(label "PWR3V3"
-		(at 251.46 22.86 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eaa98ebd-3eee-4826-818f-c2ae1eb36ed8")
 	)
 	(label "SDRAM_D11"
 		(at 295.91 217.17 180)
@@ -12422,16 +11964,6 @@
 		)
 		(uuid "ef80d928-798e-4ab5-bcbc-988436422766")
 	)
-	(label "PWR3V3"
-		(at 127 350.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "efae0112-6901-4d48-8f3a-4d8f97e61fa5")
-	)
 	(label "PWRFVBUS"
 		(at 67.31 278.13 180)
 		(effects
@@ -12461,16 +11993,6 @@
 			(justify left bottom)
 		)
 		(uuid "f433cbb3-df1a-428b-9fc5-bf6d5f3c5076")
-	)
-	(label "PWR3V3"
-		(at 132.08 375.92 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f4ea544a-95de-4766-a9e8-d2418a69ed96")
 	)
 	(label "SDRAM_D12"
 		(at 184.15 142.24 180)
@@ -12531,16 +12053,6 @@
 			(justify right bottom)
 		)
 		(uuid "fe1d71a2-0305-4550-951b-b0db59e83d76")
-	)
-	(label "PWR3V3"
-		(at 58.42 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe2c7df9-daf3-40e1-b5c9-cb887e673b58")
 	)
 	(label "GND"
 		(at 184.15 165.1 180)
@@ -12608,6 +12120,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 295.91 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2962372"
 			(at 295.91 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13246,6 +12769,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 57.15 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02b047b1-3a0b-4ba8-a98a-823f6363056f")
+		(property "Reference" "#PWR084"
+			(at 57.15 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 57.15 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 57.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8cfdd0e-acf4-4c51-ba97-4feb53ab6a7a")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 147.32 393.7 0)
 		(unit 1)
@@ -13567,6 +13168,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 132.08 375.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "091af3f7-8336-48b9-b3d7-530c81b2a893")
+		(property "Reference" "#PWR070"
+			(at 132.08 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 132.08 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 132.08 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91663bfa-1f93-48f2-ba34-61173244424a")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 293.37 149.86 0)
 		(unit 1)
@@ -13637,6 +13316,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 96.52 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c994206-3905-4a8a-b5a9-5b6c0b607f24")
+		(property "Reference" "#PWR089"
+			(at 96.52 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 96.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 96.52 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e14d9fc4-3539-4ef0-bf12-b25f44f1e394")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -13723,6 +13480,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 78.74 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ebc9bce-31ba-45f7-8c6c-12eb244c823d")
+		(property "Reference" "#PWR073"
+			(at 78.74 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 78.74 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 78.74 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c05c2a22-f44c-4239-80ad-34b40e90018c")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 408.94 57.15 0)
 		(unit 1)
@@ -13794,6 +13629,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR0129")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 43.18 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15c7de8e-6a1e-4c48-b738-343cac2227e6")
+		(property "Reference" "#PWR083"
+			(at 43.18 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 43.18 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 43.18 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2bac475-180a-451b-9095-d386c6d69d56")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -14122,6 +14035,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 123.19 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a45eab3-cf34-4117-8ab0-b9818330a20a")
+		(property "Reference" "#PWR090"
+			(at 123.19 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 123.19 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 123.19 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d4feee8-51f0-4f3c-8e98-f85b2ebc28c4")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR090")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 370.84 55.88 0)
 		(unit 1)
@@ -14374,6 +14365,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 363.22 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1baf9c2a-e57f-4605-9dea-ffd52225c57a")
+		(property "Reference" "#PWR096"
+			(at 363.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 363.22 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 363.22 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "975d1f1a-77dc-4e86-987e-a2f4a693ae95")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -14770,6 +14839,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 139.7 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26d98cd7-2fb1-414d-80e3-226adb167207")
+		(property "Reference" "TP14"
+			(at 412.75 139.6999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 140.9699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5dc73a8-dee3-4c4e-a365-6534d8111266")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 142.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29c57dba-2b76-4d6c-a6f8-44d61a401b5d")
+		(property "Reference" "TP15"
+			(at 412.75 142.2399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 143.5099 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70df7ee3-adbf-406b-a13e-c3d8b62c94b3")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 102.87 300.99 90)
 		(unit 1)
@@ -15098,6 +15327,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 383.54 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "354a6b1b-cdca-4673-8120-90330ff5a4b9")
+		(property "Reference" "#PWR0100"
+			(at 383.54 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 383.54 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 383.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 383.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f11663a-e339-4ec7-9090-b44b3fc31093")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 123.19 69.85 0)
 		(mirror y)
@@ -15174,6 +15481,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 85.09 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38a4428d-3c07-4b2a-85f7-53d091d5bc12")
+		(property "Reference" "#PWR080"
+			(at 85.09 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 85.09 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 85.09 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d94fea62-2ec9-4327-a46f-6ba31e2fb6b9")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -15414,6 +15799,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 29.21 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "411fb741-6aca-47da-89a0-f92ad14c627b")
+		(property "Reference" "#PWR076"
+			(at 29.21 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 29.21 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 29.21 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7434c243-78a2-41b9-bda2-399b05760f5b")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 147.32 377.19 180)
 		(unit 1)
@@ -15566,6 +16029,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 99.06 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44e74952-c5ad-4cf2-8890-f080a8a4041d")
+		(property "Reference" "#PWR087"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 99.06 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 99.06 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7548f178-776e-43a6-85d4-8437b6a8674f")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -15806,6 +16347,86 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d6d2792-0aee-430e-947f-529e8ca09ae7")
+		(property "Reference" "TP12"
+			(at 412.75 134.6199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 135.8899 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7f0fb21-2e33-42be-bbbe-b66bc06d1e6f")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -16286,6 +16907,242 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 397.51 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53fc703b-6854-4be9-9c29-8842f81136ce")
+		(property "Reference" "#PWR098"
+			(at 397.51 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 397.51 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 397.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 397.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 397.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1aba1888-53ed-4301-bb91-778350880c12")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 57.15 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5555c54f-ad56-4c53-b2f5-1027be7df445")
+		(property "Reference" "#PWR078"
+			(at 57.15 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 57.15 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 57.15 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a14e65e-d3c9-4c00-8935-e25618ca1dbe")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57ef9166-08b6-4331-9e71-b2e95b143451")
+		(property "Reference" "TP8"
+			(at 412.75 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 125.7299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b294d159-d669-4687-9fcb-13252a1e6581")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 57.15 156.21 0)
 		(unit 1)
@@ -16689,6 +17546,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 433.07 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c561cd8-4f72-4a44-be5b-590731b031db")
+		(property "Reference" "TP2"
+			(at 438.15 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 438.15 83.8199 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 433.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 433.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64714ac6-00bb-41d2-9bb6-14b34c9b0d58")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 433.07 87.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f463c25-bb56-4d03-9eb6-24d1309d66c8")
+		(property "Reference" "TP4"
+			(at 438.15 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 438.15 88.8999 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 433.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 433.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90a884ab-16f7-47d3-adf4-d85fd0500029")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 228.6 149.86 0)
 		(unit 1)
@@ -16912,6 +17929,83 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 80.01 275.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "634d823f-ac5f-446a-aae5-cea43695df9c")
+		(property "Reference" "#PWR072"
+			(at 80.01 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V0"
+			(at 80.01 271.526 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 80.01 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a073a52a-19bb-41dd-b5aa-d1ff7deacf7d")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -17388,6 +18482,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 129.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "723ef58f-6e64-4994-98a9-d71fb31d7881")
+		(property "Reference" "TP10"
+			(at 412.75 129.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 130.8099 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be3b5e23-7110-4e7f-8ff2-90d22292599f")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 41.91 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73cf95bf-6d88-4d6f-b815-7ef23204ec6f")
+		(property "Reference" "#PWR075"
+			(at 41.91 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 41.91 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 41.91 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7de3c575-a66a-4e16-859f-075e902d78a0")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 99.06 152.4 0)
 		(mirror y)
@@ -17464,6 +18716,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 280.67 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "791c4c72-5522-443d-8f0f-3d5f907944c5")
+		(property "Reference" "#PWR0104"
+			(at 280.67 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 280.67 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 280.67 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 280.67 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 280.67 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e40501c-2058-432c-bb4f-74201e1073a7")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -17931,6 +19261,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 444.5 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d53de8a-9208-4f31-9233-9c929c601185")
+		(property "Reference" "#PWR0102"
+			(at 444.5 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 444.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 444.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 444.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 444.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41a49ec5-eb35-4337-b7d1-3f0008a1abb4")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 132.08 294.64 180)
 		(unit 1)
@@ -18263,6 +19671,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 248.92 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "829d2563-ebc1-4697-b53f-e738ff340eaf")
+		(property "Reference" "#PWR093"
+			(at 248.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 248.92 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a4ce3e9-7bdc-490d-a2dd-605ef40589f2")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 383.54 83.82 0)
 		(unit 1)
@@ -18333,6 +19819,164 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 433.07 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "835a75cd-170b-4a03-80aa-ad94c3846585")
+		(property "Reference" "TP7"
+			(at 438.15 95.2499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 438.15 96.5199 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 433.07 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 433.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "961861d6-0cd0-46c1-9253-6ecfc27225c9")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 83.82 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "852dd5fe-6efa-4f0e-a2fd-26fc0aa93925")
+		(property "Reference" "#PWR088"
+			(at 83.82 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 83.82 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 83.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8ade1a7-2401-45cc-b749-7e6a2ac4265c")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -19158,6 +20802,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 433.07 92.71 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ed2a3f9-df57-4bea-bc03-deef1625aab7")
+		(property "Reference" "TP6"
+			(at 438.15 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 438.15 93.9799 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 433.07 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 433.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d13dad5-1315-4783-90a9-df6cce94c444")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 226.06 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fcfe9eb-572c-453b-ba4f-1ebb9fca6d9a")
+		(property "Reference" "#PWR094"
+			(at 226.06 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 226.06 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 226.06 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06b0a3dc-3e47-4001-88d0-2bad2bf8decc")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 57.15 152.4 0)
 		(mirror y)
@@ -19261,7 +21063,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TP_PWR3V3"
+		(property "Value" "TP_+3V3"
 			(at 139.3952 351.663 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19311,6 +21113,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 71.12 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4dd4d16-78ad-433b-8e46-ebf53ded673b")
+		(property "Reference" "#PWR085"
+			(at 71.12 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 71.12 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 71.12 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a37fe611-49b5-4eb6-8426-351970a871c2")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -19393,6 +21273,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 58.42 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9b6e701-f45e-45ea-ac4e-c4832a53c4e1")
+		(property "Reference" "#PWR092"
+			(at 58.42 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 58.42 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 58.42 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c66e70c-a964-4725-bb4c-29a995e3ac72")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -19721,6 +21679,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0418393-b0cc-4a50-80a4-f33d5dd81cd9")
+		(property "Reference" "TP13"
+			(at 412.75 137.1599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 138.4299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c8bfdaf-8478-46e6-a912-83c16cb30078")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Power_Supervisor:TPS3808DBV")
 		(at 58.42 50.8 0)
 		(unit 1)
@@ -19818,6 +21856,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 99.06 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1234296-c037-4a97-ba25-b8c25ff7590a")
+		(property "Reference" "#PWR081"
+			(at 99.06 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 99.06 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 99.06 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb32e238-f461-4403-b313-9057bfe5f7dd")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -20209,6 +22325,161 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 30.48 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b58ba8f3-8dd5-4a5e-b977-225c51d4b1f9")
+		(property "Reference" "#PWR074"
+			(at 30.48 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 30.48 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 30.48 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62e4269d-a2a9-4bde-968b-a8cfc06006b6")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 30.48 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b85e6d4f-62df-47a9-964a-631bbe63ec52")
+		(property "Reference" "#PWR071"
+			(at 30.48 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V0"
+			(at 30.48 346.456 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 30.48 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "162a572c-3ffb-4000-b75b-b037fe7b7404")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 73.66 38.1 0)
 		(unit 1)
@@ -20363,6 +22634,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 143.51 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb2f76ea-74fe-48f8-a10e-5f9ee8258ba9")
+		(property "Reference" "#PWR091"
+			(at 143.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 143.51 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 143.51 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afb6734e-96a9-44f8-82a0-22d47de93a49")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -20699,118 +23048,6 @@
 		)
 	)
 	(symbol
-		(lib_id "pmod:PMOD-Device-x2-Type-1A-GPIO")
-		(at 408.94 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bd3e3243-2479-493f-a810-fe0bb2b63b8b")
-		(property "Reference" "PMOD1"
-			(at 404.8586 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PMOD-Device-x2-Type-1A-GPIO"
-			(at 399.796 164.084 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LD-PMOD:PMOD_2x06_HOST"
-			(at 397.51 164.084 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 407.67 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 408.94 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "528867b3-a2bf-45fe-bce8-1a563791a32b")
-		)
-		(pin "3"
-			(uuid "53dcb785-aa55-4bc7-a599-90aa7bd9c4b0")
-		)
-		(pin "9"
-			(uuid "95846bac-8af1-46cb-acab-e700d34c1f05")
-		)
-		(pin "8"
-			(uuid "c46deea8-a236-4a3a-bc41-319ca4ccaa8c")
-		)
-		(pin "7"
-			(uuid "82bdf514-c598-4110-9dfe-a19ca73fa110")
-		)
-		(pin "12"
-			(uuid "8bb40e36-d37c-4992-89c2-53fa32d07f45")
-		)
-		(pin "1"
-			(uuid "b8fc1535-4b03-4057-a055-62716e5c9e2f")
-		)
-		(pin "11"
-			(uuid "221ee7f2-884b-4192-8fa4-7a1e112c1d5f")
-		)
-		(pin "4"
-			(uuid "5f0780fd-d5dd-43df-b845-7e216b7eb727")
-		)
-		(pin "2"
-			(uuid "62955d9c-ea3a-4a07-8835-705b75ccd3f5")
-		)
-		(pin "6"
-			(uuid "1fb0b0da-85cb-473e-831f-09979fe2f6b2")
-		)
-		(pin "10"
-			(uuid "61b62faa-5290-45c3-95e9-d93047e0c6a1")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
-					(reference "PMOD1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 532.13 24.13 0)
 		(unit 1)
@@ -20881,6 +23118,164 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0affd0f-1b3e-4dba-baac-0ef9ab3f2648")
+		(property "Reference" "TP9"
+			(at 412.75 126.9999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 128.2699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13ec01cc-6188-4f5a-9e61-5e6a7a671f25")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 370.84 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c19e28c5-afea-4bd2-8395-3a2aa7e845f4")
+		(property "Reference" "#PWR097"
+			(at 370.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 370.84 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370.84 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 370.84 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e11c2535-c036-4ac9-8048-0c5b10a0fae8")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -20958,6 +23353,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 85.09 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3a43ada-1d36-43ef-820d-7498b4e67357")
+		(property "Reference" "#PWR086"
+			(at 85.09 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 85.09 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 85.09 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bacb148-e254-4ea5-a167-a6de27f48d3d")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -21223,6 +23696,240 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 29.21 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c65a1acc-bcc4-418c-b560-cab5f7172f7c")
+		(property "Reference" "#PWR082"
+			(at 29.21 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 29.21 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 29.21 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ecf2689-26d4-4f6b-9794-582c812ad497")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 439.42 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8b8f7d1-a625-436f-974e-632423cdf322")
+		(property "Reference" "#PWR0101"
+			(at 439.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 439.42 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 439.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 439.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 439.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78195ed1-a1e6-4c73-8811-521e67d6b005")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 212.09 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9f39b1a-3087-4fce-8f21-5edba3cad377")
+		(property "Reference" "#PWR0103"
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 212.09 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 212.09 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0abbcdb-65ea-484c-bacc-ffe82a3e8f59")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 43.18 182.88 0)
 		(unit 1)
@@ -21294,6 +24001,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 408.94 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc60fa60-1d93-4cee-8b75-e29712223bf7")
+		(property "Reference" "#PWR099"
+			(at 408.94 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 408.94 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 408.94 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 408.94 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 408.94 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e3bc4a1-33f9-4117-a7d2-c34025728c09")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -21745,6 +24530,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 433.07 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d439bac4-8f2a-4af7-9d5d-299fe6ec31b2")
+		(property "Reference" "TP5"
+			(at 438.15 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 438.15 91.4399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 433.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 433.07 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12eb8ff6-50e8-44b5-a74c-f638011bb82a")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 144.78 294.64 180)
 		(unit 1)
@@ -21980,6 +24845,240 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 147.32 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6ac3f84-2941-4541-ae93-ef6fceb3ac04")
+		(property "Reference" "#PWR068"
+			(at 147.32 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 147.32 356.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 147.32 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "660fd07e-0795-4fab-9437-692c848270d8")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 43.18 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7882ba6-2acc-419d-851f-57db9a8483d3")
+		(property "Reference" "#PWR077"
+			(at 43.18 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 43.18 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a549c660-3bd5-4804-b21f-0e7465bc6115")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 132.08 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "daaf2c56-d1c1-4366-bcb9-b8315e438817")
+		(property "Reference" "#PWR067"
+			(at 132.08 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 132.08 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 132.08 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0245479-500f-47e7-8f95-6aaafced9eb5")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -22539,6 +25638,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 71.12 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e637e420-6ad9-4f97-a8bd-d58de8b5b86f")
+		(property "Reference" "#PWR079"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 71.12 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 71.12 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e51e8129-a2b1-4d5a-85d2-1ee21399d91a")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 57.15 179.07 0)
 		(mirror y)
@@ -22698,6 +25875,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 407.67 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eafb9d81-3d5b-4808-b88d-5227df8483ac")
+		(property "Reference" "TP11"
+			(at 412.75 132.0799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 412.75 133.3499 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 407.67 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 407.67 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d39b8ca-8a31-456a-be77-49ae555a3366")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 41.91 238.76 0)
 		(unit 1)
@@ -22849,6 +26106,86 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 433.07 85.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f539cd81-699b-408f-a173-941815013083")
+		(property "Reference" "TP3"
+			(at 438.15 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 438.15 86.3599 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 433.07 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 433.07 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "121d415d-0b3d-4f21-bc2f-9512f80d352f")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -23084,6 +26421,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
 					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 355.6 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fbe1adcd-75e8-4723-9343-36aadb863b3c")
+		(property "Reference" "#PWR095"
+			(at 355.6 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 355.6 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 355.6 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68368d68-149c-4c2a-9628-73cb936cf206")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)

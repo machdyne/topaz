@@ -2046,414 +2046,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "e-radionica.com schematics:3V3"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 4.445 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Value" "3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "3V3_0_1"
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "e-radionica.com schematics:3V3_A"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 4.445 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Value" "3V3_A"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"3V3_A\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "3V3_A_0_1"
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "3V3_A_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "3V3_A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "e-radionica.com schematics:CGND"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 4.445 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Value" "CGND"
-				(at 0 -2.921 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"CGND\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CGND_0_1"
-				(polyline
-					(pts
-						(xy -0.762 -1.27) (xy -1.016 -2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.27) (xy 0.762 -1.27)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy -0.254 -2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CGND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(hide yes)
-					(name "CGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "e-radionica.com schematics:CRYSTAL_3225_4_PAD"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2655,166 +2247,6 @@
 						(effects
 							(font
 								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "e-radionica.com schematics:GND"
-			(power global)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 4.445 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -2.921 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 4.445 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy -0.762 -1.27) (xy 0.762 -1.27)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -1.524) (xy 0.635 -1.524)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.381 -1.778) (xy 0.381 -1.778)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.127 -2.032) (xy 0.127 -2.032)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
 							)
 						)
 					)
@@ -3365,6 +2797,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDPWR"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 19.05 12.7)
@@ -3531,6 +3150,12 @@
 		(uuid "d5643dc9-53cf-482c-98d1-201198af09b4")
 	)
 	(junction
+		(at 64.77 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d88660fa-3234-4259-be07-bad37d61c3d2")
+	)
+	(junction
 		(at 57.785 128.27)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -3586,7 +3211,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.955 127) (xy 147.955 125.095)
+			(xy 147.955 127) (xy 147.955 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3816,13 +3441,13 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 172.72) (xy 98.425 172.72)
+			(xy 95.25 172.72) (xy 98.425 172.72)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "2d03581c-901f-41d7-a921-cef843e342ab")
+		(uuid "3327f1f3-e280-4505-9382-1e2c7cd0cecc")
 	)
 	(wire
 		(pts
@@ -3863,6 +3488,16 @@
 			(type solid)
 		)
 		(uuid "37944708-6616-4064-8b64-7391eca9249a")
+	)
+	(wire
+		(pts
+			(xy 95.25 168.91) (xy 95.25 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39780fba-88f2-44eb-b7fa-97bd115ad93e")
 	)
 	(wire
 		(pts
@@ -4026,6 +3661,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 186.055) (xy 64.77 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fc50b33-d38a-4c61-a1bf-732c33edf9de")
+	)
+	(wire
+		(pts
 			(xy 40.64 157.48) (xy 65.405 157.48)
 		)
 		(stroke
@@ -4126,16 +3771,6 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 157.48) (xy 94.615 158.75)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "6ecd9c80-0ca6-4f46-836f-7e4cffc6a50a")
-	)
-	(wire
-		(pts
 			(xy 137.16 21.59) (xy 144.78 21.59)
 		)
 		(stroke
@@ -4156,13 +3791,23 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 127) (xy 163.83 125.095)
+			(xy 163.83 127) (xy 163.83 125.73)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
 		(uuid "74506316-bf09-4ba2-bbb4-d05ee09da34a")
+	)
+	(wire
+		(pts
+			(xy 57.785 125.73) (xy 57.15 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74b5f40a-cc7e-4df8-b2c5-d3094c084b1f")
 	)
 	(wire
 		(pts
@@ -4296,7 +3941,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.045 157.48) (xy 94.615 157.48)
+			(xy 106.045 157.48) (xy 95.25 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4426,16 +4071,6 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 170.18) (xy 94.615 172.72)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "948030ba-19fd-45ef-8e53-4dbca0bfbd3a")
-	)
-	(wire
-		(pts
 			(xy 34.29 102.235) (xy 34.29 103.505)
 		)
 		(stroke
@@ -4503,6 +4138,16 @@
 			(type dash)
 		)
 		(uuid "a9a13775-6da5-4ec1-8808-5dbde05a1157")
+	)
+	(wire
+		(pts
+			(xy 95.25 157.48) (xy 95.25 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab3c78e7-fdc6-48a2-a6ea-d143d04f0548")
 	)
 	(wire
 		(pts
@@ -4636,7 +4281,7 @@
 	)
 	(wire
 		(pts
-			(xy 65.405 176.53) (xy 65.405 179.07)
+			(xy 64.77 176.53) (xy 64.77 179.705)
 		)
 		(stroke
 			(width 0)
@@ -4684,16 +4329,6 @@
 		)
 		(uuid "c53c1ebf-6977-4c69-9cc8-9a44c7507294")
 	)
-	(wire
-		(pts
-			(xy 65.405 185.42) (xy 65.405 187.325)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "cbd29e8b-cca5-4678-b3c8-da6e85e497a9")
-	)
 	(polyline
 		(pts
 			(xy 133.35 117.475) (xy 133.35 142.875)
@@ -4713,6 +4348,16 @@
 			(type solid)
 		)
 		(uuid "cfbbc755-49e6-44fa-a1e9-1793410ac50d")
+	)
+	(wire
+		(pts
+			(xy 64.77 176.53) (xy 65.405 176.53)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d005a3c5-f7b9-4611-9b09-2d57c29a2328")
 	)
 	(wire
 		(pts
@@ -4736,7 +4381,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.785 176.53) (xy 65.405 176.53)
+			(xy 57.785 176.53) (xy 64.77 176.53)
 		)
 		(stroke
 			(width 0)
@@ -4893,6 +4538,16 @@
 			(type solid)
 		)
 		(uuid "fb948b47-c37b-45cc-bb3f-d20ad58cdfa6")
+	)
+	(wire
+		(pts
+			(xy 57.15 123.19) (xy 57.15 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba294c7-518e-402c-860b-f20f0709db7d")
 	)
 	(wire
 		(pts
@@ -5634,6 +5289,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 64.77 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "057b4334-0c0d-4795-80b3-f83f8b327661")
+		(property "Reference" "#PWR0156"
+			(at 64.77 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 64.897 192.3542 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae51849a-3608-4087-8785-926d69b2eddd")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR0156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "e-radionica.com schematics:0603R")
 		(at 65.405 171.45 90)
 		(unit 1)
@@ -5706,82 +5438,6 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "e-radionica.com schematics:GND")
-		(at 82.55 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0b267570-1b0f-41f6-8ee7-7f4fbe2de559")
-		(property "Reference" "#PWR023"
-			(at 86.995 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 82.55 145.415 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.995 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.995 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 82.55 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a6d65fd9-6f4e-4464-8455-2fff4b86ae02")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -5953,7 +5609,7 @@
 	)
 	(symbol
 		(lib_id "e-radionica.com schematics:0603C")
-		(at 65.405 182.245 90)
+		(at 64.77 182.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5963,7 +5619,7 @@
 		(dnp no)
 		(uuid "145232d3-e899-45a4-a762-818adb528440")
 		(property "Reference" "C12"
-			(at 68.58 182.245 90)
+			(at 67.945 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5973,7 +5629,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 62.23 182.245 0)
+			(at 61.595 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5983,7 +5639,7 @@
 			)
 		)
 		(property "Footprint" "e-radionica.com footprinti:0603C"
-			(at 65.405 182.245 0)
+			(at 64.77 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5994,7 +5650,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 65.405 182.245 0)
+			(at 64.77 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6005,7 +5661,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 65.405 182.245 0)
+			(at 64.77 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6024,6 +5680,83 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 163.83 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15df1384-4ed2-4fe2-a915-bc574f46709b")
+		(property "Reference" "#PWR064"
+			(at 163.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_A"
+			(at 163.83 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 163.83 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea73bf7c-f561-4f14-b7d8-7e2b5130dd28")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -6195,7 +5928,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1d865f04-b752-4ffa-b17b-2acb7985d919")
 		(property "Reference" "#PWR031"
 			(at 114.3 22.86 0)
@@ -6208,14 +5940,15 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 114.3 15.24 0)
+		(property "Value" "+3V3_A"
+			(at 110.744 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -6579,8 +6312,8 @@
 		)
 	)
 	(symbol
-		(lib_id "e-radionica.com schematics:3V3")
-		(at 147.955 125.095 0)
+		(lib_id "power:+3V3")
+		(at 95.25 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6588,52 +6321,54 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "35a2685c-446d-4afa-83cd-b1dfc103e4d0")
-		(property "Reference" "#PWR067"
-			(at 152.4 125.095 0)
+		(fields_autoplaced yes)
+		(uuid "37da2a01-4e5c-4742-8674-9f7fd101e35c")
+		(property "Reference" "#PWR066"
+			(at 95.25 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "3V3"
-			(at 147.955 121.285 0)
+		(property "Value" "+3V3"
+			(at 95.25 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 121.285 0)
+			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 121.285 0)
+			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
-			(at 147.955 125.095 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 95.25 168.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6643,88 +6378,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e13052f9-a788-4e98-a893-01c598e3c1da")
+			(uuid "776c223f-dedb-4231-b5ec-933743e5202d")
 		)
 		(instances
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR067")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "e-radionica.com schematics:3V3_A")
-		(at 163.83 125.095 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35d8d855-bf63-4187-9117-191d96191b12")
-		(property "Reference" "#PWR073"
-			(at 168.275 125.095 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "3V3_A"
-			(at 163.83 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.275 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.275 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 163.83 125.095 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f31b86a8-b939-49fa-a0b7-f41e11f801de")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR073")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -7036,82 +6695,6 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "#PWR0135")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "e-radionica.com schematics:GND")
-		(at 65.405 187.325 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "49be217e-b28d-41cb-8bb0-404fda7f57e1")
-		(property "Reference" "#PWR016"
-			(at 69.85 187.325 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 65.405 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 183.515 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 183.515 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 65.405 187.325 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4bac9bfb-3999-45f7-aece-7e4e38dd8ad4")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7586,6 +7169,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 161.29 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6445b1dd-db68-43f7-bb35-bc8be8f8220f")
+		(property "Reference" "#PWR01"
+			(at 161.29 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CGND"
+			(at 161.163 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 161.29 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7ae58cd-cfaf-4427-8d70-cc5bb61166d5")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 149.86 175.26 0)
 		(unit 1)
@@ -7748,82 +7409,6 @@
 		)
 	)
 	(symbol
-		(lib_id "e-radionica.com schematics:GND")
-		(at 149.86 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6c945210-0b12-4671-bb86-4302b0f27ef0")
-		(property "Reference" "#PWR068"
-			(at 154.305 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 149.86 139.065 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.305 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.305 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b91b061-8853-4553-a42f-d07b57806f6b")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "e-radionica.com schematics:0603R")
 		(at 73.025 133.35 90)
 		(unit 1)
@@ -7896,82 +7481,6 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "e-radionica.com schematics:3V3_A")
-		(at 57.785 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73534f44-5b44-4136-ab65-a95e9229ed4c")
-		(property "Reference" "#PWR013"
-			(at 62.23 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "3V3_A"
-			(at 57.785 122.555 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 57.785 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a87dc64-9da6-4ece-beeb-a13c81302c04")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8410,82 +7919,6 @@
 		)
 	)
 	(symbol
-		(lib_id "e-radionica.com schematics:CGND")
-		(at 161.29 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "85402659-908e-4258-955e-d8b665ca8550")
-		(property "Reference" "#PWR070"
-			(at 165.735 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "CGND"
-			(at 161.163 139.065 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.735 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.735 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f03fc416-eb1c-4a41-869c-821415b91e0a")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR070")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 158.75 175.26 0)
 		(unit 1)
@@ -8796,6 +8229,83 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 57.15 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "911d0ae1-6e4a-42b7-a0ed-f53527de7e69")
+		(property "Reference" "#PWR065"
+			(at 57.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_A"
+			(at 57.15 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 57.15 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "610e2270-6e80-4f6b-879e-ded8e9abb015")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -9117,82 +8627,6 @@
 		)
 	)
 	(symbol
-		(lib_id "e-radionica.com schematics:CGND")
-		(at 94.615 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "99432a6e-d7a0-40b9-8cda-34f3105250ee")
-		(property "Reference" "#PWR027"
-			(at 99.06 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "CGND"
-			(at 94.488 161.925 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 94.615 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b75239d-f6d5-4837-915f-25f78c52d6fc")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "e-radionica.com schematics:0603R")
 		(at 37.465 140.97 0)
 		(unit 1)
@@ -9265,6 +8699,83 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 82.55 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c3d0cdc-a4be-4508-b19b-f80d020882c3")
+		(property "Reference" "#PWR0157"
+			(at 82.55 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 82.55 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57d8642c-9d31-4057-b4d2-a6854681a1d1")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -9822,82 +9333,6 @@
 		)
 	)
 	(symbol
-		(lib_id "e-radionica.com schematics:3V3")
-		(at 94.615 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c4b4a921-d368-4717-81a1-fd5956a18430")
-		(property "Reference" "#PWR028"
-			(at 99.06 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 94.615 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 94.615 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "80311c53-82e4-4205-a207-0a53a2afac32")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "e-radionica.com schematics:0603R")
 		(at 155.575 134.62 0)
 		(unit 1)
@@ -9976,6 +9411,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 147.955 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbb5f6c7-e93e-4df5-b3f6-b58ad58edc92")
+		(property "Reference" "#PWR063"
+			(at 147.955 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 147.955 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.955 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.955 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 147.955 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e34c3ca-58ff-413e-8c66-ec151da8d0c5")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "e-radionica.com schematics:0603R")
 		(at 57.785 171.45 90)
 		(unit 1)
@@ -10048,6 +9561,84 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 95.25 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d176e315-5d8d-48f7-86da-f0446a17888a")
+		(property "Reference" "#PWR02"
+			(at 95.25 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CGND"
+			(at 95.123 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 95.25 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db15da2e-8d9a-48fe-a4ee-1d26953edafe")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -10360,6 +9951,83 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 149.86 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc4158e5-2e12-4a34-afbc-7c684650313b")
+		(property "Reference" "#PWR0155"
+			(at 149.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 149.987 140.2842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 149.86 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a87f7a52-44df-4a86-965f-dc65910046ca")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
