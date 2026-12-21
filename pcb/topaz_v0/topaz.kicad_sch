@@ -3115,7 +3115,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TLV62568DDC"
+		(symbol "Regulator_Switching:TLV62569DBV"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3132,7 +3132,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TLV62568DDC"
+			(property "Value" "TLV62569DBV"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3143,7 +3143,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3156,7 +3156,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62568.pdf"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62569.pdf"
 				(at -6.35 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3167,7 +3167,7 @@
 					)
 				)
 			)
-			(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 1A, SOT-23-6"
+			(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3200,7 +3200,7 @@
 					)
 				)
 			)
-			(symbol "TLV62568DDC_0_1"
+			(symbol "TLV62569DBV_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -3213,7 +3213,7 @@
 					)
 				)
 			)
-			(symbol "TLV62568DDC_1_1"
+			(symbol "TLV62569DBV_1_1"
 				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
@@ -3286,24 +3286,6 @@
 						)
 					)
 				)
-				(pin open_collector line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "PG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin input line
 					(at 7.62 0 180)
 					(length 2.54)
@@ -3314,7 +3296,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3495,30 +3477,27 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U101"
-				(at -12.7 48.26 0)
+			(property "Reference" "CN1"
+				(at 0 52.07 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" ""
-				(at -15.748 -47.752 0)
+			(property "Value" "Conn_02x35_Counter_Clockwise"
+				(at 0 49.53 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Connector_Mezzanine:CONN-SMD_70P-P0.40_HCTL_HC-PBB40C-70DP-0.4V-02"
+			(property "Footprint" "LD-CONNECTORS:CONN-SMD_70P-P0.40_HC-PBB40C-70DS-0.4V-3.0-02"
 				(at -0.508 50.546 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3540,7 +3519,18 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Generic connector, double row, 02x35, counter clockwise pin numbering scheme (similar to DIP packge numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C19089292"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4888,24 +4878,6 @@
 						)
 					)
 					(alternate "rsvd" unspecified line)
-				)
-				(pin power_in line
-					(at -5.08 -49.53 90)
-					(length 2.54)
-					(name "MP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 				)
 			)
 			(embedded_fonts no)
@@ -6627,145 +6599,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "pspice:C"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 2.54 3.81 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "C"
-				(at 2.54 -3.81 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Capacitor symbol for simulation only"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "simulation"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -3.81 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 6.35 270)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -6.35 90)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "pspice:INDUCTOR"
 			(pin_numbers
 				(hide yes)
@@ -7042,6 +6875,18 @@
 		(uuid "e9223ea8-e3a4-414b-9f91-6468c0fb6b69")
 	)
 	(rectangle
+		(start 115.57 205.74)
+		(end 198.12 254)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f35b5dd9-6021-4433-b44a-09c070d865e5")
+	)
+	(rectangle
 		(start 16.51 91.44)
 		(end 194.31 201.93)
 		(stroke
@@ -7137,6 +6982,27 @@
 		)
 		(uuid "50307b6e-6044-4659-90d1-2a454ebf5cae")
 	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 138.938 210.566 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "55cc3d2a-3f8e-4a27-ad95-0b71ee826070")
+	)
+	(text "(15k/3.3k+1)*0.6V = 3.32V\n"
+		(exclude_from_sim no)
+		(at 90.424 344.932 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "55f66031-e81e-4308-ba93-6faa5e85847e")
+	)
 	(text "SD-Card"
 		(exclude_from_sim no)
 		(at 216.154 24.638 0)
@@ -7157,17 +7023,6 @@
 		)
 		(uuid "9bd5c250-4b69-4774-bc2b-6bb2e956a959")
 	)
-	(text "0.6 * (1 + (210/47)) = 3.28"
-		(exclude_from_sim no)
-		(at 102.87 345.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae3932c9-fe71-4838-8b6c-fe91ad9a12cc")
-	)
 	(text "Ethernet"
 		(exclude_from_sim no)
 		(at 353.568 106.426 0)
@@ -7178,7 +7033,7 @@
 		)
 		(uuid "b1db5316-2172-40ad-afa6-bd84f0b4c04c")
 	)
-	(text "64MB SDRAM"
+	(text "64MB SDRAM\n\nMT48LC32M16A2P-75"
 		(exclude_from_sim no)
 		(at 265.176 260.096 0)
 		(effects
@@ -7380,10 +7235,6 @@
 		(at 88.9 236.22)
 		(uuid "c7be684c-8d47-4939-bf33-9ae282721553")
 	)
-	(no_connect
-		(at 152.4 196.85)
-		(uuid "d8ab7e52-9567-4056-90a9-4a621806eea0")
-	)
 	(wire
 		(pts
 			(xy 354.33 140.97) (xy 363.22 140.97)
@@ -7403,16 +7254,6 @@
 			(type default)
 		)
 		(uuid "01335cd5-ca48-4e9d-a9bb-d731f117e4fc")
-	)
-	(wire
-		(pts
-			(xy 106.68 353.06) (xy 106.68 350.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "014c7e42-ec09-474c-abb2-70f69b44ef8a")
 	)
 	(wire
 		(pts
@@ -7766,7 +7607,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 373.38) (xy 147.32 360.68)
+			(xy 147.32 367.03) (xy 147.32 360.68)
 		)
 		(stroke
 			(width 0)
@@ -8073,6 +7914,16 @@
 			(type default)
 		)
 		(uuid "3ad1a6b3-7bd4-462e-b870-f7dd6b896070")
+	)
+	(wire
+		(pts
+			(xy 121.92 350.52) (xy 121.92 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bb79f21-fd9f-4af5-b9e4-53e9e9723f99")
 	)
 	(wire
 		(pts
@@ -8606,6 +8457,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 363.22) (xy 106.68 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651d263e-4ee1-4d28-9ec3-dbb2e444d139")
+	)
+	(wire
+		(pts
 			(xy 184.15 121.92) (xy 175.26 121.92)
 		)
 		(stroke
@@ -8936,6 +8797,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 350.52) (xy 106.68 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee3c852-245c-4a59-b3f6-c98845a58cd2")
+	)
+	(wire
+		(pts
 			(xy 228.6 140.97) (xy 241.3 140.97)
 		)
 		(stroke
@@ -8993,6 +8864,16 @@
 			(type default)
 		)
 		(uuid "821f1c29-0e8d-4b84-912c-38a28297b52e")
+	)
+	(wire
+		(pts
+			(xy 39.37 363.22) (xy 39.37 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c0e3f3-a388-4bca-972b-eb63762df233")
 	)
 	(wire
 		(pts
@@ -9456,16 +9337,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 350.52) (xy 121.92 353.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acc8556a-219e-444b-b314-5a7b37bee9be")
-	)
-	(wire
-		(pts
 			(xy 137.16 116.84) (xy 128.27 116.84)
 		)
 		(stroke
@@ -9496,7 +9367,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 353.06) (xy 39.37 350.52)
+			(xy 39.37 350.52) (xy 39.37 355.6)
 		)
 		(stroke
 			(width 0)
@@ -9596,6 +9467,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 363.22) (xy 121.92 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6906bc7-ced0-4504-9036-dcb0103174e1")
+	)
+	(wire
+		(pts
 			(xy 254 86.36) (xy 273.05 86.36)
 		)
 		(stroke
@@ -9623,16 +9504,6 @@
 			(type default)
 		)
 		(uuid "b8b47a68-2d57-4d54-8c85-1e17831706c4")
-	)
-	(wire
-		(pts
-			(xy 106.68 375.92) (xy 106.68 365.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9f2579c-8c0b-4b67-b50d-bb4fb9e7946f")
 	)
 	(wire
 		(pts
@@ -9946,7 +9817,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 381) (xy 147.32 386.08)
+			(xy 147.32 374.65) (xy 147.32 379.73)
 		)
 		(stroke
 			(width 0)
@@ -10023,6 +9894,16 @@
 			(type default)
 		)
 		(uuid "e1446507-5b82-4115-b56e-39064da643c5")
+	)
+	(wire
+		(pts
+			(xy 147.32 387.35) (xy 147.32 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1473116-7e5a-484d-82d1-fa04371cbd4a")
 	)
 	(wire
 		(pts
@@ -10103,16 +9984,6 @@
 			(type default)
 		)
 		(uuid "e827fda4-bca8-4fac-bd08-bdbc608a6821")
-	)
-	(wire
-		(pts
-			(xy 39.37 365.76) (xy 39.37 368.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec113cf5-8c60-4676-8ee8-01f755b82d3f")
 	)
 	(wire
 		(pts
@@ -12332,6 +12203,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 237.49 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2bac573f-be0a-4ada-bf15-83d99dd8aa1f")
 		)
@@ -12492,6 +12374,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 226.06 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -12673,6 +12566,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 41.91 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57f20e70-7b63-4457-ae72-de2ad39573bd")
 		)
@@ -12745,6 +12649,17 @@
 		)
 		(property "Description" ""
 			(at 241.3 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 241.3 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12988,6 +12903,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 34.29 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91077a9f-9855-4eb3-821b-f080718c871b")
 		)
@@ -13005,7 +12931,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 532.13 49.53 0)
+		(at 175.26 224.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13016,7 +12942,7 @@
 		(fields_autoplaced yes)
 		(uuid "0796bbc3-e3d4-4ccd-b489-01dd3aa9f717")
 		(property "Reference" "#PWR060"
-			(at 532.13 55.88 0)
+			(at 175.26 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13027,7 +12953,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 532.13 53.975 0)
+			(at 175.26 229.235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13037,7 +12963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 532.13 49.53 0)
+			(at 175.26 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13048,7 +12974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 49.53 0)
+			(at 175.26 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13059,7 +12985,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 49.53 0)
+			(at 175.26 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13142,6 +13068,17 @@
 			)
 		)
 		(property "Description" "Fuse, small symbol"
+			(at 69.85 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C269106"
 			(at 69.85 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -13456,6 +13393,17 @@
 		)
 		(property "Description" ""
 			(at 266.7 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 266.7 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13779,6 +13727,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 71.12 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "06c16c39-1304-4e15-a681-56841cdfbea6")
 		)
@@ -13851,6 +13810,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 85.09 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 85.09 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -14019,6 +13989,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 43.18 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc9991a2-d8b4-412d-9278-26430ab57aef")
 		)
@@ -14177,6 +14158,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 370.84 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9cd7871b-1d6c-45f1-bb90-93037f0e9c9d")
 		)
@@ -14249,6 +14241,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 72.39 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 72.39 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14547,7 +14550,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33"
+		(property "Value" "33R"
 			(at 157.353 61.722 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,6 +14585,17 @@
 		)
 		(property "Description" ""
 			(at 156.21 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23140"
+			(at 156.21 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14746,6 +14760,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 255.27 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8eeac45b-bcae-45e0-b4a5-77365148a112")
 		)
@@ -14844,7 +14869,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14924,7 +14949,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15064,6 +15089,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25105"
+			(at 102.87 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ce48a22-9c19-41e6-8b6d-433f473f1cb6")
 		)
@@ -15087,7 +15123,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 532.13 73.66 0)
+		(at 175.26 248.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15098,7 +15134,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e74103b-fa29-4deb-b760-0a44cc15d42d")
 		(property "Reference" "#PWR062"
-			(at 532.13 80.01 0)
+			(at 175.26 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15109,7 +15145,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 532.13 78.105 0)
+			(at 175.26 253.365 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15119,7 +15155,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 532.13 73.66 0)
+			(at 175.26 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15130,7 +15166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 73.66 0)
+			(at 175.26 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15141,7 +15177,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 73.66 0)
+			(at 175.26 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15247,7 +15283,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pspice:C")
+		(lib_id "Device:C")
 		(at 106.68 359.41 0)
 		(unit 1)
 		(body_style 1)
@@ -15303,6 +15339,17 @@
 		)
 		(property "Description" ""
 			(at 106.68 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1634"
+			(at 106.68 359.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15461,6 +15508,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 123.19 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 123.19 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15706,6 +15764,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 355.6 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "404bba9b-d70c-4bf0-a556-3e4e0bd603c2")
 		)
@@ -15799,6 +15868,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Switching:TLV62569DBV")
+		(at 63.5 353.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ef01242-657a-4376-a7af-84f1b8c272db")
+		(property "Reference" "U1"
+			(at 63.5 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV62569DBV"
+			(at 63.5 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 64.77 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62569.pdf"
+			(at 57.15 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
+			(at 63.5 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C141836"
+			(at 63.5 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c10f40d-ec04-4e1c-9dfa-7d013a830c81")
+		)
+		(pin "2"
+			(uuid "fbc2dc99-d816-45e0-96ac-b4d2a6e65ba4")
+		)
+		(pin "3"
+			(uuid "240d9c00-2dae-4e42-81c0-6a57aeed3dba")
+		)
+		(pin "5"
+			(uuid "173f0600-1364-49bd-9e8a-992631dee050")
+		)
+		(pin "4"
+			(uuid "aef290a3-94e2-4b29-9747-5945657f528f")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 29.21 170.18 0)
 		(unit 1)
@@ -15878,7 +16049,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 147.32 377.19 180)
+		(at 147.32 370.84 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15888,7 +16059,7 @@
 		(dnp no)
 		(uuid "41abca9e-0c29-4d92-8252-13233c3098da")
 		(property "Reference" "R1"
-			(at 145.542 378.3584 0)
+			(at 145.542 372.0084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15898,8 +16069,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K5"
-			(at 145.542 376.047 0)
+		(property "Value" "4K7"
+			(at 145.542 369.697 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15910,7 +16081,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 149.098 377.19 90)
+			(at 149.098 370.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15921,7 +16092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 377.19 0)
+			(at 147.32 370.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15932,7 +16103,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 377.19 0)
+			(at 147.32 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 147.32 370.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16178,6 +16360,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25105"
+			(at 142.24 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "05eab873-1271-4c68-8d43-a27be15c67ab")
 		)
@@ -16251,6 +16444,17 @@
 		)
 		(property "Description" ""
 			(at 34.29 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49108621"
+			(at 34.29 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16358,7 +16562,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16489,6 +16693,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 71.12 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -16734,6 +16949,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4184"
+			(at 251.46 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61ef1033-f583-43de-817e-d90f69e30d19")
 		)
@@ -16827,7 +17053,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pspice:C")
+		(lib_id "Device:C")
 		(at 121.92 359.41 0)
 		(unit 1)
 		(body_style 1)
@@ -16883,6 +17109,17 @@
 		)
 		(property "Description" ""
 			(at 121.92 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
+			(at 121.92 359.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17068,7 +17305,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -17286,6 +17523,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 29.21 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67396230-ad5a-4520-b131-1d542ea797a1")
 		)
@@ -17380,18 +17628,18 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 532.13 34.29 0)
+		(at 175.26 209.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c20e5a1-b3b1-49ac-b70c-0c3b6301ab77")
 		(property "Reference" "H1"
-			(at 535.305 31.7499 0)
+			(at 178.435 207.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17402,7 +17650,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 535.305 34.2899 0)
+			(at 178.435 209.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17413,7 +17661,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad"
-			(at 532.13 34.29 0)
+			(at 175.26 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17424,7 +17672,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 34.29 0)
+			(at 175.26 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17435,7 +17683,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 34.29 0)
+			(at 175.26 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17530,6 +17778,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23733"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cd82871b-d57c-4b19-b1a4-ebe7afdf75d2")
 		)
@@ -17551,7 +17810,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -17631,7 +17890,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18233,6 +18492,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 408.94 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f38de71-eca3-4e84-a6f4-79cd0d27529d")
 		)
@@ -18390,6 +18660,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4184"
+			(at 254 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44c4bcaf-8246-4d09-9637-a71d1d0f7762")
 		)
@@ -18487,7 +18768,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18696,6 +18977,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 99.06 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 99.06 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -19097,18 +19389,18 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 532.13 71.12 0)
+		(at 175.26 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79e9bae4-e0e6-447b-a8bc-fc2b825d8d1d")
 		(property "Reference" "H4"
-			(at 535.305 68.5799 0)
+			(at 178.435 243.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19119,7 +19411,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 535.305 71.1199 0)
+			(at 178.435 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19130,7 +19422,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad"
-			(at 532.13 71.12 0)
+			(at 175.26 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19141,7 +19433,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 71.12 0)
+			(at 175.26 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19152,7 +19444,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 71.12 0)
+			(at 175.26 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19202,7 +19494,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "3K3"
 			(at 94.488 384.683 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19237,6 +19529,17 @@
 		)
 		(property "Description" ""
 			(at 92.71 383.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 92.71 383.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19404,6 +19707,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 132.08 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9b3f4661-8a39-4b1a-975b-f7d9c69b4912")
 		)
@@ -19503,9 +19817,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fd8735f-20a3-4531-b5dc-f7b45e141a0d")
@@ -19645,6 +19959,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 444.5 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4184"
 			(at 444.5 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -19830,7 +20155,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20095,7 +20420,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 532.13 60.96 0)
+		(at 175.26 236.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20106,7 +20431,7 @@
 		(fields_autoplaced yes)
 		(uuid "86729feb-b920-4efb-be2a-3f3fc8844fdd")
 		(property "Reference" "#PWR061"
-			(at 532.13 67.31 0)
+			(at 175.26 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20117,7 +20442,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 532.13 65.405 0)
+			(at 175.26 240.665 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20127,7 +20452,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 532.13 60.96 0)
+			(at 175.26 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20138,7 +20463,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 60.96 0)
+			(at 175.26 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20149,7 +20474,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 60.96 0)
+			(at 175.26 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20234,6 +20559,17 @@
 		)
 		(property "Description" ""
 			(at 293.37 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 293.37 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20642,18 +20978,18 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 532.13 46.99 0)
+		(at 175.26 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9397e572-574f-4e1e-a3af-1fc102ecf260")
 		(property "Reference" "H2"
-			(at 535.305 44.4499 0)
+			(at 178.435 219.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20664,7 +21000,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 535.305 46.9899 0)
+			(at 178.435 222.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20675,7 +21011,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad"
-			(at 532.13 46.99 0)
+			(at 175.26 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20686,7 +21022,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 46.99 0)
+			(at 175.26 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20697,7 +21033,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 46.99 0)
+			(at 175.26 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20807,7 +21143,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -21026,6 +21362,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 57.15 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a7dbd369-0835-4588-949f-cc0a4c367bc6")
 		)
@@ -21047,9 +21394,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a0280435-17d3-4e99-9436-3d6940ca6aa6")
 		(property "Reference" "TP1"
@@ -21263,6 +21610,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 43.18 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c86bc9e-b05b-4983-8aa5-343d0b1f45ca")
 		)
@@ -21421,6 +21779,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4184"
+			(at 439.42 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b40001d-b2fa-43e9-8294-43d89e6f0896")
 		)
@@ -21493,6 +21862,17 @@
 		)
 		(property "Description" ""
 			(at 228.6 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 228.6 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21583,6 +21963,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 397.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "320f5f4c-0400-40d4-b8ab-515bf1d72323")
 		)
@@ -21663,6 +22054,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4184"
+			(at 256.54 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4c6448db-c5d7-4e95-b30d-a64a337511f4")
 		)
@@ -21684,7 +22086,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -22006,6 +22408,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977777"
+			(at 78.74 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "8e02fc50-c6b4-49e1-aae5-0d71e652f10a")
 		)
@@ -22106,6 +22519,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 85.09 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac9e3494-01d8-459d-b7a6-ad38e1b9dbbc")
 		)
@@ -22186,6 +22610,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2765186"
+			(at 35.56 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A12"
 			(uuid "54815ec7-db63-489c-80e4-f2b7c05c2190")
 		)
@@ -22242,7 +22677,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 532.13 36.83 0)
+		(at 175.26 212.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22253,7 +22688,7 @@
 		(fields_autoplaced yes)
 		(uuid "b53b1dd6-e044-42d0-b515-718b14cf4cb7")
 		(property "Reference" "#PWR059"
-			(at 532.13 43.18 0)
+			(at 175.26 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22264,7 +22699,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 532.13 41.275 0)
+			(at 175.26 216.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22274,7 +22709,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 532.13 36.83 0)
+			(at 175.26 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22285,7 +22720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 36.83 0)
+			(at 175.26 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22296,7 +22731,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 36.83 0)
+			(at 175.26 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22544,6 +22979,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 73.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "783842d2-d1ea-420d-9b8f-496f2f91b91a")
 		)
@@ -22616,6 +23062,17 @@
 		)
 		(property "Description" ""
 			(at 317.5 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
+			(at 317.5 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22783,6 +23240,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25105"
+			(at 102.87 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ebb30b7d-0534-4490-bdad-133780d09853")
 		)
@@ -22806,7 +23274,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 147.32 389.89 90)
+		(at 147.32 383.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22817,7 +23285,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb897a29-a524-40f8-8ef4-ffaed3a4c8fc")
 		(property "Reference" "D1"
-			(at 151.13 390.2074 90)
+			(at 151.13 383.8574 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22828,7 +23296,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 151.13 392.7474 90)
+			(at 151.13 386.3974 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22839,7 +23307,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
-			(at 147.32 389.89 0)
+			(at 147.32 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22850,7 +23318,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 389.89 0)
+			(at 147.32 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22861,7 +23329,18 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 147.32 389.89 0)
+			(at 147.32 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C965827"
+			(at 147.32 383.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22943,6 +23422,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 99.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 99.06 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -23049,18 +23539,18 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 532.13 24.13 0)
+		(at 156.21 248.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c03ade9e-b7ab-43de-afe8-61826637138a")
 		(property "Reference" "FID1"
-			(at 534.67 22.8599 0)
+			(at 158.75 247.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23071,7 +23561,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 534.67 25.3999 0)
+			(at 158.75 250.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23082,7 +23572,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_0.5mm_Mask1.5mm"
-			(at 532.13 24.13 0)
+			(at 156.21 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23093,7 +23583,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 24.13 0)
+			(at 156.21 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23104,7 +23594,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 532.13 24.13 0)
+			(at 156.21 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23129,7 +23619,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23437,98 +23927,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TLV62568DDC")
-		(at 63.5 353.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3ef1bc9-f044-4d67-8244-399eee68d9d9")
-		(property "Reference" "U1"
-			(at 63.5 343.7382 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV62568DDC"
-			(at 63.5 346.0496 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 64.77 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62568.pdf"
-			(at 57.15 341.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 353.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7739b60e-e3ec-4e48-a7fa-161446af6451")
-		)
-		(pin "2"
-			(uuid "cf11a31d-a41f-470f-ad62-d9799ae3d530")
-		)
-		(pin "3"
-			(uuid "90c2d851-06f1-4f85-a6bd-2d43a2fcdbf7")
-		)
-		(pin "4"
-			(uuid "2f1b499a-5eb8-4527-8dcf-dd3c4086ff67")
-		)
-		(pin "5"
-			(uuid "192cf735-35e6-4965-b728-d97eefcf6214")
-		)
-		(pin "6"
-			(uuid "4cd94eb8-d53b-4ba3-a9ba-1d5d1e3fa976")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 30.48 234.95 0)
 		(mirror y)
@@ -23595,6 +23993,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 30.48 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3284924f-673e-4605-bbc0-116afe6ee9f2")
 		)
@@ -23612,18 +24021,18 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 532.13 58.42 0)
+		(at 175.26 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c58db9b7-935e-47be-bdc8-466ffff13b66")
 		(property "Reference" "H3"
-			(at 535.305 55.8799 0)
+			(at 178.435 231.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23634,7 +24043,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 535.305 58.4199 0)
+			(at 178.435 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23645,7 +24054,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad"
-			(at 532.13 58.42 0)
+			(at 175.26 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23656,7 +24065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 532.13 58.42 0)
+			(at 175.26 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23667,7 +24076,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 532.13 58.42 0)
+			(at 175.26 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24148,6 +24557,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C19089292"
+			(at 157.48 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "17"
 			(uuid "cf307e4e-2d72-497e-8d3f-ff5aa0f52c71")
 		)
@@ -24358,9 +24778,6 @@
 		(pin "36"
 			(uuid "6656b88b-e875-4e4e-99b5-9fcc8e90e6ec")
 		)
-		(pin "MP"
-			(uuid "bcf01118-ce31-4b12-8889-66cb06158553")
-		)
 		(instances
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c"
@@ -24392,7 +24809,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "210K"
+		(property "Value" "15K"
 			(at 94.488 360.553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24435,6 +24852,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22809"
+			(at 92.71 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ce0b615-2317-4e7d-b754-481edbf5691e")
 		)
@@ -24456,9 +24884,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d25339d8-262f-4310-81cd-e70963b14971")
 		(property "Reference" "J3"
@@ -24535,7 +24963,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -24675,6 +25103,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 144.78 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "39a0fc3d-8940-4274-8907-a094884a6abe")
 		)
@@ -24757,6 +25196,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 83.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7aa1440a-2982-4702-98ba-35d7617db736")
 		)
@@ -24793,7 +25243,7 @@
 				)
 			)
 		)
-		(property "Value" "INDUCTOR"
+		(property "Value" "2.2uH"
 			(at 81.28 347.3704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25162,7 +25612,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pspice:C")
+		(lib_id "Device:C")
 		(at 39.37 359.41 0)
 		(unit 1)
 		(body_style 1)
@@ -25218,6 +25668,17 @@
 		)
 		(property "Description" ""
 			(at 39.37 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 39.37 359.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25385,6 +25846,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 29.21 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "43475bc4-1ce5-4de2-9c80-6a652c1d0e18")
 		)
@@ -25542,6 +26014,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4184"
+			(at 248.92 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a2da6e10-6518-4a7d-bfaa-70e8dcddc9a7")
 		)
@@ -25614,6 +26097,17 @@
 		)
 		(property "Description" ""
 			(at 363.22 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 363.22 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25782,6 +26276,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 57.15 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d2479d27-691b-48ff-aca2-b795b15f22ca")
 		)
@@ -25880,7 +26385,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -26096,6 +26601,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702"
+			(at 304.8 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "718175b4-0f21-4703-84b5-08e7474fd648")
 		)
@@ -26117,7 +26633,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -26324,6 +26840,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 132.08 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
 			(at 132.08 388.62 0)
 			(hide yes)
 			(show_name no)
@@ -26561,6 +27088,17 @@
 		)
 		(property "Description" ""
 			(at 279.4 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 279.4 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

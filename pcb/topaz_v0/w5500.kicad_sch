@@ -344,6 +344,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1758,143 +1923,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "e-radionica.com schematics:0603L"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "0603L"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "e-radionica.com footprinti:0603L"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603L_0_1"
-				(arc
-					(start -3.175 0)
-					(mid -2.2225 0.9388)
-					(end -1.27 0)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.27 0)
-					(mid -0.3175 0.9388)
-					(end 0.635 0)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.635 0)
-					(mid 1.5875 0.9388)
-					(end 2.54 0)
-					(stroke
-						(width 0.0006)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0603L_1_1"
-				(pin passive line
-					(at -5.715 0 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "e-radionica.com schematics:0603R"
 			(pin_numbers
 				(hide yes)
@@ -3221,6 +3249,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 127) (xy 163.83 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c4de3dc-c152-4673-acd7-c27acccefa27")
+	)
+	(wire
+		(pts
 			(xy 133.35 88.9) (xy 133.35 95.25)
 		)
 		(stroke
@@ -3748,16 +3786,6 @@
 			(type solid)
 		)
 		(uuid "6719314c-5921-4fd2-9d10-c1668d62e322")
-	)
-	(wire
-		(pts
-			(xy 160.655 127) (xy 163.83 127)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "6bd2b4bf-4b4f-4cb4-926d-506bbb1d919e")
 	)
 	(wire
 		(pts
@@ -4311,7 +4339,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 127) (xy 147.955 127)
+			(xy 147.955 127) (xy 152.4 127)
 		)
 		(stroke
 			(width 0)
@@ -5191,6 +5219,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21189"
+			(at 23.495 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b5ff424-1ef7-4003-a36e-6c37b0d46d50")
 		)
@@ -5263,6 +5302,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 121.92 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 121.92 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -5428,6 +5478,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23185"
+			(at 65.405 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "361a69e2-12ba-4440-af3e-c1317840edf8")
 		)
@@ -5500,6 +5561,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 114.3 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 114.3 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -5592,6 +5664,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 144.78 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2cff386d-d046-4fae-8707-a1df8b4fe166")
 		)
@@ -5662,6 +5745,17 @@
 		)
 		(property "Description" ""
 			(at 64.77 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C57112"
+			(at 64.77 182.88 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5903,6 +5997,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1647"
+			(at 43.18 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "748852ff-992b-4243-aa24-c5f4fa7c5ae3")
 		)
@@ -6053,6 +6158,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 152.4 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 152.4 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6263,7 +6379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "e-radionica.com footprinti:0603R"
 			(at 123.19 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -6296,6 +6412,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2930060"
+			(at 123.19 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "89e10ea2-94bd-4c3a-aaf4-a5c0826ea8e3")
 		)
@@ -6306,6 +6433,96 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead")
+		(at 156.21 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36be7454-4d8a-42ae-aa77-d5a4976f7b21")
+		(property "Reference" "FB1"
+			(at 156.464 122.936 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "600R @ 100MHz"
+			(at 156.718 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "e-radionica.com footprinti:0603L"
+			(at 156.21 128.778 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 156.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1002"
+			(at 156.21 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "01807b95-d4c5-4ec3-affb-c7f34762700e")
+		)
+		(pin "1"
+			(uuid "610b2cb9-32cb-41ad-9b51-5f49ec2f096b")
+		)
+		(instances
+			(project "topaz"
+				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
+					(reference "FB1")
 					(unit 1)
 				)
 			)
@@ -6529,6 +6746,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1631"
+			(at 76.835 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b9b8751-aa59-4ac2-a230-b9dac409fedd")
 		)
@@ -6600,6 +6828,17 @@
 		)
 		(property "Description" ""
 			(at 33.02 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
+			(at 33.02 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6763,6 +7002,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23140"
+			(at 37.465 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2373eed1-7135-488c-88b0-1bd843c096e8")
 		)
@@ -6801,8 +7051,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "EDK106M016A9BAA"
-			(at 73.406 40.386 90)
+		(property "Value" "10uF"
+			(at 75.946 33.274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6812,7 +7062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_Elec_4x5.4"
 			(at 80.01 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6835,6 +7085,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, US symbol"
+			(at 80.01 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C72485"
 			(at 80.01 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7387,6 +7648,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C9006"
+			(at 33.02 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fbe461bc-ed4f-489c-be3d-b6a48f514dd5")
 		)
@@ -7463,6 +7735,17 @@
 		)
 		(property "Description" ""
 			(at 73.025 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 73.025 133.35 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7549,6 +7832,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1631"
+			(at 73.025 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e230986-172d-4d54-9dea-b461f6c10a6d")
 		)
@@ -7559,84 +7853,6 @@
 			(project "topaz"
 				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
 					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "e-radionica.com schematics:0603L")
-		(at 155.575 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7a6cf073-e076-44cc-81d6-0f5605586944")
-		(property "Reference" "FB1"
-			(at 155.2575 123.825 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MMZ1608S601ATA00"
-			(at 155.2575 128.905 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "e-radionica.com footprinti:0603L"
-			(at 155.575 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 155.575 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 155.575 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de3220bf-bd05-4af5-900a-57589dabc619")
-		)
-		(pin "2"
-			(uuid "e0430905-f27f-4ca1-a0c5-4afc0bfa6b47")
-		)
-		(instances
-			(project "topaz"
-				(path "/9c8c3f90-2ec8-460c-9e3f-05232d81185c/3520442d-9ce0-4fb9-bb2e-f5bc26eedea9"
-					(reference "FB1")
 					(unit 1)
 				)
 			)
@@ -8001,9 +8217,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87f2e0e3-997d-4468-b720-6d5f9e4d616c")
@@ -8211,6 +8427,17 @@
 		)
 		(property "Description" ""
 			(at 57.785 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23185"
+			(at 57.785 133.35 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8533,6 +8760,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23733"
+			(at 124.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13a3518d-bb94-48cd-a206-4c95c491baa8")
 		)
@@ -8611,6 +8849,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23138"
+			(at 113.665 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "802ced97-7313-4083-ab86-06b5d5326c70")
 		)
@@ -8681,6 +8930,17 @@
 		)
 		(property "Description" ""
 			(at 37.465 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23140"
+			(at 37.465 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8844,6 +9104,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23185"
+			(at 65.405 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a36e7a4-8bb8-46a4-9a71-d20ed31d84df")
 		)
@@ -8926,6 +9197,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15195"
+			(at 115.57 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ff188632-fbff-4394-895c-52fc599b8e62")
 		)
@@ -8998,6 +9280,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 129.54 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 129.54 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9240,6 +9533,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23140"
+			(at 37.465 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb5c1877-11c3-4817-86d0-3e2937363517")
 		)
@@ -9387,6 +9691,17 @@
 		)
 		(property "Description" ""
 			(at 155.575 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 155.575 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9551,6 +9866,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23185"
+			(at 57.785 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f4250ab0-b2f0-4e1f-809b-927673de25e0")
 		)
@@ -9707,6 +10033,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23140"
+			(at 37.465 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a97504e1-e58f-46a7-82f7-552fb5fc866d")
 		)
@@ -9778,6 +10115,17 @@
 		)
 		(property "Description" ""
 			(at 23.495 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1647"
+			(at 23.495 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9933,6 +10281,17 @@
 		)
 		(property "Description" ""
 			(at 77.47 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 77.47 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10173,6 +10532,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23138"
+			(at 113.665 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "50f19efe-fbb3-450f-a853-eb37b6d3a84e")
 		)
@@ -10271,9 +10641,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e72b0c57-afc2-45b7-a0b6-0f58231cbf47")
@@ -10431,9 +10801,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec687861-2175-4989-a5c1-27fd5db365d7")
@@ -10530,8 +10900,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "EDK106M016A9BAA"
-			(at 166.624 40.386 90)
+		(property "Value" "10uF"
+			(at 164.338 34.036 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10541,7 +10911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_Elec_4x5.4"
 			(at 160.02 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10564,6 +10934,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, US symbol"
+			(at 160.02 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C72485"
 			(at 160.02 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10655,6 +11036,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 87.63 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a51f1aa8-bacb-4d12-9ec7-62df5dffa5e6")
 		)
@@ -10727,6 +11119,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 137.16 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 137.16 29.21 0)
 			(hide yes)
 			(show_name no)

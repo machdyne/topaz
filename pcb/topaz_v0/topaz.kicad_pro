@@ -605,7 +605,7 @@
           "show": true
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
           "show": true
@@ -621,14 +621,56 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Beschreibung",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
-      "name": "Grouped By Value",
-      "sort_asc": true,
-      "sort_field": "Reference"
+      "name": "",
+      "sort_asc": false,
+      "sort_field": "Value"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -678,7 +720,7 @@
         "uuid": "9c8c3f90-2ec8-460c-9e3f-05232d81185c"
       }
     ],
-    "used_designators": "#PWR1-6,#PWR9-31,#PWR44-54,#PWR56,#PWR58,#PWR63-68,#PWR70-104,#PWR106-107,#PWR126-157,C1-2,C8-12,C14,C33,C40-75,D2,FB1,FD1,FID1,H5-8,J4,JP1-4,K1-2,R4-6,R17-41,SW2,TP2-15,U3-4,U6-10,X1-2,Y1-2",
+    "used_designators": "#PWR1-6,#PWR9-31,#PWR44-54,#PWR56,#PWR58,#PWR63-68,#PWR70-104,#PWR106-107,#PWR126-157,C1-2,C8-12,C14,C33,C40-75,D2,FB1-2,FD1,FID1,H5-8,J4,JP1-4,K1-2,R4-6,R17-41,SW2,TP2-15,U3-4,U6-10,X1-2,Y1-2",
     "variants": []
   },
   "sheets": [
